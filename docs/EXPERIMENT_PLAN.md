@@ -1,6 +1,6 @@
 # Initial experiment plan
 
-Status: design scaffold; no scientific claims have been validated. The original proposal is preserved as `proposal.pdf`. This document resolves its operational ambiguities as implementation proceeds.
+This document records the original study design. The [poster overview](../README.md) reports the measured results, and the [proposal](proposal.pdf) provides the research context.
 
 ## Primary question
 

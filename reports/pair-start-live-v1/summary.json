@@ -1,0 +1,133 @@
+{
+  "arms": {
+    "four_first": {
+      "abstentions": 0,
+      "available": 24,
+      "correct": 23,
+      "mean": {
+        "batch_ns": 3804484320.8333335,
+        "batches": 1.0,
+        "calls": 4.0,
+        "decision_ns": 87413.33333333333,
+        "input_tokens": 434.0,
+        "output_tokens": 546.9583333333334,
+        "resident_ns": 3806738883.7916665,
+        "tokens": 980.9583333333334
+      },
+      "physical": {
+        "batch_ns": 91307623700,
+        "batches": 24,
+        "calls": 96,
+        "decision_ns": 2097920,
+        "input_tokens": 10416,
+        "output_tokens": 13127,
+        "resident_ns": 91361733211,
+        "tokens": 23543
+      },
+      "stops": {
+        "certified": 5,
+        "exhausted": 1,
+        "margin": 18
+      }
+    },
+    "pair_start": {
+      "abstentions": 0,
+      "available": 24,
+      "correct": 23,
+      "mean": {
+        "batch_ns": 3691675502.75,
+        "batches": 1.0416666666666667,
+        "calls": 2.0833333333333335,
+        "decision_ns": 77178.08333333333,
+        "input_tokens": 225.91666666666666,
+        "output_tokens": 280.0833333333333,
+        "resident_ns": 3693035962.3333335,
+        "tokens": 506.0
+      },
+      "physical": {
+        "batch_ns": 88600212066,
+        "batches": 25,
+        "calls": 50,
+        "decision_ns": 1852274,
+        "input_tokens": 5422,
+        "output_tokens": 6722,
+        "resident_ns": 88632863096,
+        "tokens": 12144
+      },
+      "stops": {
+        "margin": 1,
+        "pair_agreement": 23
+      }
+    }
+  },
+  "by_two_first_stop": {
+    "margin": {
+      "mean_seconds": -1.246734716,
+      "mean_tokens": 0.0,
+      "median_seconds": -1.246734716,
+      "n": 1
+    },
+    "pair_agreement": {
+      "mean_seconds": 0.17285238395652175,
+      "mean_tokens": 495.60869565217394,
+      "median_seconds": 0.077648552,
+      "n": 23
+    }
+  },
+  "compared_candidates": 50,
+  "complete": 24,
+  "completed_arms": 48,
+  "different_candidate_texts": 8,
+  "different_candidate_votes": 0,
+  "faster": 23,
+  "first_order": {
+    "four_first": {
+      "mean_seconds": 0.169255481,
+      "mean_tokens": 509.25,
+      "median_seconds": 0.0910538915,
+      "n": 12
+    },
+    "pair_start": {
+      "mean_seconds": 0.058150361916666664,
+      "mean_tokens": 440.6666666666667,
+      "median_seconds": 0.063885526,
+      "n": 12
+    }
+  },
+  "four_only_correct": 0,
+  "identical_common_text": 17,
+  "identical_common_votes": 24,
+  "mismatch": {
+    "count": 0,
+    "denominator": 24,
+    "interval95": [
+      0.0,
+      0.14247359772252577
+    ],
+    "rate": 0.0,
+    "upper95": 0.1173461561549487
+  },
+  "more_serial_rounds": 1,
+  "paired": {
+    "mean_seconds": 0.11370292145833333,
+    "mean_tokens": 474.9583333333333,
+    "median_seconds": 0.0774808375,
+    "n": 24,
+    "seconds_ci95": [
+      -0.03318550122812497,
+      0.22952840389374993
+    ],
+    "tokens_ci95": [
+      415.25,
+      531.3333333333334
+    ]
+  },
+  "possible_mismatches_all_scheduled": [
+    0,
+    0
+  ],
+  "scheduled": 24,
+  "token_saving_fraction": 0.4841778872701016,
+  "two_only_correct": 0,
+  "warm_time_criterion": false
+}
