@@ -1,0 +1,22 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 271828,
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "first_candidates_sha256": "7b5885ca22d0e48d8b1b64e39680e40b5be94048bbe43f2f0a5af417e6ed00d7",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "paired": {
+    "adaptive_only_correct": 6,
+    "both_same_correctness": 293,
+    "difference_percentage_points": 1.6666666666666667,
+    "paired_bootstrap_95_points": [
+      0.0,
+      3.3333333333333335
+    ],
+    "single_abstentions": 8,
+    "single_only_correct": 1
+  },
+  "run_id": "poster-sampling-v1",
+  "selection": "first recorded candidate per question with original seed",
+  "source": "exports/first-batch-v1.zip",
+  "source_sha256": "6359d38b4f88983b8ff1f19b135fdb79d671526caa4d36b2d2533430e1ab1a56"
+}

@@ -1,0 +1,25 @@
+{
+  "archive": {
+    "path": "exports/poster-results-v1.zip",
+    "bytes": 82291523,
+    "sha256": "30e5531be29010e2ae003ae900e7475e2f64219934309bbfe3755e0755085402",
+    "entries": 286,
+    "size_limit_bytes": 500000000
+  },
+  "source_revision": "812867a25210f995dfcd222c11e40aff305c2900",
+  "verified": {
+    "zip_crc": true,
+    "extracted_sha256_manifest": true,
+    "archived_study_hashes": true,
+    "portable_poster_table_rows": 7,
+    "portable_paired_questions": 300
+  },
+  "packaging_job": "14278482",
+  "state": "COMPLETED",
+  "node": "ins094",
+  "elapsed_seconds": 6,
+  "allocated_cpus": 2,
+  "allocated_cpu_core_seconds": 12,
+  "allocated_gpu_seconds": 0,
+  "slurm_end": "2026-12-06T11:01:05"
+}
