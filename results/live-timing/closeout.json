@@ -1,0 +1,24 @@
+{
+  "charged_stage_gpu_seconds": 3918,
+  "gpu_jobs": [
+    "14279098",
+    "14279712",
+    "14279777"
+  ],
+  "paired": 480,
+  "preparation_cpu_jobs": [
+    "14279075",
+    "14279078",
+    "14279104"
+  ],
+  "remaining_future_ids": 2375,
+  "scheduled": 480,
+  "stage_closing_cumulative_gpu_seconds": 55189,
+  "stage_remaining_gpu_seconds": 2262,
+  "verified": true,
+  "workflow_cpu_jobs": [
+    "14279099",
+    "14279713",
+    "14279778"
+  ]
+}

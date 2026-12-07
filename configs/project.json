@@ -116,7 +116,7 @@
     "accounting_unit": "allocated_gpu_seconds",
     "allocation_grace_headroom_seconds": 60,
     "count_setup_and_failed_allocations": true,
-    "gpu_seconds_total": 51393,
+    "gpu_seconds_total": 57451,
     "gpus_per_job_max": 1,
     "inode_ceiling": 150000,
     "max_walltime_seconds_per_gpu_job": 1800,
@@ -142,7 +142,7 @@
     "gpu_closed_at": "2026-12-02T15:10:01-05:00"
   },
   "schema_version": 1,
-  "stage": "fallback_timing",
+  "stage": "esc_poster",
   "checker_audit": {
     "run_id": "checker-audit-v1",
     "status": "first_masked_review_complete",
@@ -631,5 +631,62 @@
     "terminal_accounting": "reports/fallback-timing-v1/terminal-accounting.json",
     "latest": "reports/fallback-timing-v1/latest.json",
     "stage_cpu_only_core_seconds": 242
+  },
+  "report_validation": {
+    "status": "complete",
+    "config": "configs/report-validation-v1.json",
+    "results": "reports/REPORT_VALIDATION_RESULTS.md",
+    "stage_gpu_seconds": 0,
+    "available_future_ids": 2855,
+    "cpu_core_seconds": 74,
+    "cpu_job_ids": [
+      "14278910",
+      "14278915",
+      "14278916",
+      "14278918",
+      "14278930",
+      "14278933",
+      "14278935",
+      "14278946",
+      "14278947"
+    ],
+    "future_pool_manifest": "configs/manifests/gsm8k-pair-start-live-v1.json",
+    "terminal_accounting": "reports/report-validation-v1/terminal-accounting.json"
+  },
+  "representative_timing": {
+    "config": "configs/representative-timing-v1.json",
+    "status": "complete",
+    "opening_gpu_seconds": 51271,
+    "authorized_stage_gpu_seconds": 6180,
+    "questions": 480,
+    "maximum_seconds_per_allocation": 1800,
+    "first_gpu_job": "14279098",
+    "first_followup_job": "14279099",
+    "manifest": "configs/manifests/gsm8k-representative-timing-v1.json",
+    "remaining_future_ids": 2375,
+    "preparation_cpu_jobs": [
+      "14279075",
+      "14279078",
+      "14279104"
+    ],
+    "gpu_job_ids": [
+      "14279098",
+      "14279712",
+      "14279777"
+    ],
+    "paired_questions": 480,
+    "charged_gpu_seconds": 3918,
+    "results": "reports/REPRESENTATIVE_TIMING_RESULTS.md"
+  },
+  "esc_poster": {
+    "config": "configs/esc-poster-v1.json",
+    "status": "complete",
+    "calibration_questions": 232,
+    "calibration_requests": 800,
+    "evaluation_questions": 300,
+    "allocated_gpu_seconds": 0,
+    "remaining_future_ids": 2375,
+    "results": "reports/ESC_POSTER_RESULTS.md",
+    "terminal_accounting": "reports/esc-poster-v1/terminal-accounting.json"
   }
 }

@@ -1,33 +1,26 @@
-# How many samples does a math answer need?
+# Adaptive sampling for mathematical reasoning
 
-On 300 archived GSM8K development questions, starting Qwen2.5-7B-Instruct with two solutions and sampling further on disagreement returned the full sampler's answer on every question. Both scored 284/300. The adaptive rule used 566 mean tokens per question versus 1,744 for full sampling, a 67.5% saving on these recorded candidates. The first candidate alone scored 279/300 at 251 tokens. [Printable figure](reports/figures/poster-sampling-v1.pdf) · [Slide image](reports/figures/poster-sampling-v1.png) · [Seven-policy table](reports/poster-sampling-v1.csv)
+How much does a second batch of solutions buy after the first two answers agree or disagree? These studies use Qwen2.5-7B-Instruct on GSM8K development questions with a common 2,048-token budget. **Two-first** returns an agreeing, parseable pair immediately. Otherwise it samples further and applies the frozen voting rule. **Four-first** starts with up to four solutions. Both rules charge repeated inputs and every generated output.
 
-The **[complete poster package](exports/poster-results-v1.zip)** contains the source, per-question outcomes, sampling protocols, figures and CPU replay. Open `START_HERE.md` after extraction. The archive is 82,291,523 bytes and is tracked by Git LFS. [Release checksum](exports/poster-results-v1.zip.sha256) · [Verification receipt](reports/poster-results-v1-release.json)
-
-| Study | Result | Browse the evidence |
+| Evidence | Main result | Report data |
 |---|---|---|
-| Archived sampling on 300 questions | Of the 22 questions where the first pair did not agree, continuing fixed four errors and introduced one relative to always taking two. | [Per-question outcomes](reports/pair-start-replay-v1/transfer-questions.csv) · [Single-answer comparison and uncertainty](reports/poster-sampling-v1.json) |
-| Independent live executions on 24 fresh questions | Starting with two used 48.4% fewer tokens than starting with four. Both scored 23/24. The mean warm time saving was 0.114 s with a paired 95% interval from −0.033 to +0.230 s. | [Timing figure](reports/figures/pair-start-live-v1.pdf) · [Paired measurements](reports/pair-start-live-v1/questions.csv) |
-| Live timing on 22 extra-round questions and 22 matched controls | Starting with two saved 0.35 s on agreement controls and took 4.05 s longer on the extra-round group. The matched contrast was 4.40 s (95% interval 2.90 to 5.94). The two groups received equal weight by design. | [Matched timing figure](reports/figures/fallback-timing-v1.pdf) · [Per-match measurements](reports/fallback-timing-v1/matches.csv) |
-| Refinement, sampling and tree search on 24 questions | Across four seeds, 0/24 questions had the same unique winning strategy in both seed halves. The original question of prompt-based topology selection remains open. | [Topology figure](reports/figures/repeat-v1.pdf) · [Study data](reports/repeat-v1-analysis.json) · [Original proposal](docs/proposal.pdf) |
+| **480 fresh questions, live A6000 timing** | Two-first and four-first each scored **463/480**. Two-first used **46.8% fewer tokens**. Its mean warm latency difference was **−0.071 s** (95% interval **−0.205 to +0.067 s**). Both faster and slower average execution are compatible with this measurement. | [Live study](results/live-timing/README.md) · [Figure](results/live-timing/live-timing.pdf) · [480 paired measurements](results/live-timing/questions.csv) |
+| **300 questions, prior-art comparison** | Two-first, ESC-2, ESC-5, Beta Adaptive-Consistency and full voting returned the same 300 answers and scored **284/300**. Two-first and ESC-2 averaged **566.4 and 567.3 tokens**. Two-first used **55.2% fewer tokens** than ESC-5 and **45.9% fewer** than Adaptive-Consistency. | [Study and mechanism audit](results/sampling-comparison/README.md) · [Figure](results/sampling-comparison/figure.pdf) · [Table](results/sampling-comparison/table.pdf) |
+| **Separate 300 questions, independent archive validation** | Two-first and four-first scored **290/300** and agreed on every answer within the primary stream. Two-first used **46.85% fewer tokens** (95% interval **44.99–48.49%**). It corrected three errors relative to fixed two. | [Validation study](results/independent-validation/README.md) · [Question-level replay](results/independent-validation/replay.csv) · [Allocation controls](results/independent-validation/controls.csv) |
 
-## Retrieve and verify the ZIP
+The live experiment timed two independently executed policies on each question. The archive comparisons replay policies on matched candidates to isolate the stopping decision. The 480 live pairs measure two-first versus four-first. ESC and Adaptive-Consistency have token-cost estimates from the separate replay. All three panels contain distinct development questions.
 
-From a checkout of this branch with Git LFS installed, fetch the release object and check it against the published digest.
+## Reproduce from a checkout
 
-~~~bash
-git lfs install --local
-git lfs pull --include="exports/poster-results-v1.zip"
-sha256sum -c exports/poster-results-v1.zip.sha256
-~~~
+The numerical replay runs offline on CPU using the candidate texts, references, timings and locks in ordinary Git files. Python 3.12.16 and NumPy 2.2.6 reproduce the numerical tables. The environment lock also includes the plotting stack. [Dependency pins](requirements-data.lock) · [Source provenance](reproduction/source-map.json) · [Data and revisions](results/DATA.md)
 
-## Replay the poster results
+```bash
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-data.lock
+python reproduce_results.py
+```
 
-From the checkout root, extract the package into a new directory. With the study's pinned CPU Python environment active, the replay reconstructs the seven policy rows and paired scores from the archived generations. The environment used Python 3.12.16. [Dependency pins](requirements-data.lock)
+Use `python reproduce_results.py --study timing` for the 480 physical pairs, `--study sampling` for the prior-art comparison or `--study validation` for the independent archive. Add `--figures rendered` to regenerate the two study figures and sampling table in a new directory. The full replay verifies the release checksums, replays the actual stopping decisions, and recomputes registered scores, costs and uncertainty intervals. It reads the recorded nanosecond timings to reproduce the latency analysis.
 
-~~~bash
-unzip -q exports/poster-results-v1.zip -d poster-replay
-cd poster-replay
-sha256sum --quiet -c SHA256SUMS
-PYTHONPATH=src:. MPLBACKEND=Agg python reproduce_poster.py
-~~~
+The original project asked whether prompt representations could select among refinement, sampling and tree search. The evidence here addresses stopping within sampling. The earlier feasibility studies, figures and historical Git LFS archive remain indexed in the [earlier results](EARLIER_RESULTS.md). [Original proposal](docs/proposal.pdf)

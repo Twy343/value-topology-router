@@ -1,0 +1,5 @@
+# ESC poster scoring correction
+
+Job `14284076` committed the 300 evaluation predictions at `250bf54` and stopped while building the first invalid-candidate audit record. Both the request and candidate dictionaries used the field name `seed`. The exception occurred before the scorer wrote any results.
+
+The reporting adapter renames each copied candidate's `seed` field to `candidate_seed` before passing the rows to the registered scorer. The invalid-candidate CSV therefore retains the request seed in `seed` and the slot seed in `candidate_seed`. The original candidate records remain in both signed-off locks. The adapter checks a lossless round trip for every slot. Verification reruns the original reference-free calibration and prediction code and checks equality to the original blobs, then reproduces every numerical product. The policies, input archives, statistical specifications and split are the versions at `ce427c7`.

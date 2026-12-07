@@ -1,0 +1,30 @@
+{
+  "core": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f",
+  "files": {
+    "configs/fallback-timing-v1.json": "2ee5d61cf12a4aa07bf2fd6b32b10c96d82a367f35a49e63ed4798454a4fa868",
+    "configs/manifests/gsm8k-pair-start-live-v1.json": "61126e7bfbd72d087b8595895d8f78b67296a540be00984a95c040370abb4640",
+    "configs/representative-timing-v1.json": "ed197961bb89d80036a2678f3ae46aaf860eddb8312281eb4e34c2163df7e2e0",
+    "docs/REPRESENTATIVE_TIMING_PLAN.md": "48ea59f7fdb6503ecf872f86add9f8c9182afd4530757c012033f0160b5d6093",
+    "reports/pair-start-replay-v1/prediction-lock.json": "8ff64e75413a07237229916dd88bf919ff3d9270e8ff0ef6db2f59afee32abdd",
+    "scripts/fallback_timing/live.py": "237d724eb9f0f431a9345830d067d50a8a688b1011848a461659764a69ded8ee",
+    "scripts/fallback_timing/study.py": "2aa4cbbae08561fe3842ed35c2c4cbe8e26937204f06438f2713bf212081b7a1",
+    "scripts/first_batch/score.py": "08f97a40bed825a1b7f62629c71a145eac06a941a2d4ff984b74f96ac0273608",
+    "scripts/pair_live/audit.py": "84aa42b9b7d4b2005397e38c9bb631fa1be81322d340f025e7f8ef2b6ffbb8ad",
+    "scripts/pair_live/policy.py": "ed0a52887fab6d3fb77a67a03c8b3c5795bd7df4eb6f4adc31249d578f0e13aa",
+    "scripts/pair_start/policy.py": "bccc486c81d32e8ab5a535c468a9a528bba788b318887677866c76973810895c",
+    "scripts/prospective_screen/prepare.py": "8ef5bc37901e8d6ddb37660ca981d77b1e3bb333c53d93e33c0924ac4f52ae29",
+    "scripts/representative_timing/design.py": "9ee4d38942c788af6af6dce4695ee741db08859b181667b46ef992aa14129f61",
+    "scripts/representative_timing/live.py": "d25102d70649ec959062976aed591939e604caac1a4ea01cca7fa2f6a973c620",
+    "scripts/representative_timing/physical.py": "15e2d33fb1e6ad97d9ccc9e4ffd5af673d823d49b2bbf14bcb76eda7bce34e66",
+    "scripts/representative_timing/results.py": "074ea54586450b82fd7cfd783237ca282ae60d0c0f755e91c4967850d8e36d6c",
+    "scripts/representative_timing/study.py": "f57741186897f258344a31a3792f592e9d1586cf9d89d1919c252941939c6a47",
+    "scripts/router_live/results.py": "1896a01dfe35ab6ecd06f76ede0b36dcab4f4a436a4ebd6ee62c7c7c5d427080",
+    "scripts/router_live/study.py": "59ab5c46c18735cb6bf3d991449ba4fd2cd2bbc706d9bb1c65d5fbaab8e8f440",
+    "scripts/sampling_router/policy.py": "c9dc1f87804566946a53268fca4736ac94cdae13beb697d2160b3b048aa6a0e5",
+    "scripts/vote_stop/policy.py": "68a146bd4b0d69ac576570f2766a3d2442f89540a5ef21af8149a7ad3fb6d517",
+    "slurm/gpu.sh": "07292bf3322bedf34fb563b92925cf87ba576f21bbeca36df10dd307769fe56c"
+  },
+  "manifest_sha256": "8f3fb3bf8c59ba5c899d646a1c66b23a78ab6f2f5372cac6130ce25bb31b009e",
+  "questions_sha256": "22af8d508d6f130d90944e83244d0d8a2684c2c9ae273c8fd104929d1e1938d7",
+  "settings_sha256": "b3bf8f42ff861a3eb1dc5acf5b5175b919c5beb416dd48554d97c38245ab228e"
+}

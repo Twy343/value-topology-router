@@ -1,0 +1,20 @@
+{
+  "ceiling_gpu_seconds": 57451,
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "manifest": "configs/manifests/gsm8k-representative-timing-v1.json",
+  "margin": 2,
+  "max_wall_seconds": 1800,
+  "minimum_pair_start_seconds": 40,
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "opening_gpu_seconds": 51271,
+  "opening_pool": 2855,
+  "parent_manifest": "configs/manifests/gsm8k-pair-start-live-v1.json",
+  "parent_sha256": "61126e7bfbd72d087b8595895d8f78b67296a540be00984a95c040370abb4640",
+  "plan": "docs/REPRESENTATIVE_TIMING_PLAN.md",
+  "policy_lock_sha256": "8ff64e75413a07237229916dd88bf919ff3d9270e8ff0ef6db2f59afee32abdd",
+  "prior_policy_lock": "reports/pair-start-replay-v1/prediction-lock.json",
+  "questions": 480,
+  "run_id": "representative-timing-v1",
+  "stage_gpu_seconds": 6180,
+  "warmup_source": "configs/fallback-timing-v1.json"
+}

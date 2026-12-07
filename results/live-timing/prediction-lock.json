@@ -1,0 +1,14 @@
+{
+  "binding": "acc9eac14b6044d1cca1e3057dc76ceee84e073cea9f974894ffd63a5baa76de",
+  "complete": 480,
+  "files": {
+    "common.json.gz": "1d13f027c2f8ca4d25e16b6d08215657c1cd597e3d7bf3aa29d78465937a1be0",
+    "hardware.json": "fba75f99343500a31a7610f744832eb3de21b043dddd95c4da6628b0dc7560c6",
+    "predictions.json.gz": "883db5787d2b918b37d2c4f8159299510840c85acc9d4a484d27e1d1d7946a58",
+    "raw.json.gz": "f010e2ea0cfa28705701ef97b0f4431600a9d5fae66339a857b73045991638aa",
+    "timing.json": "34260e935d0abf610bf37be28e598e4e43de00161b62e70feb60147e94fb46db",
+    "unpaired.json.gz": "68433ac2490ea1489ab0fa739057fe71c7d6843ae152225a0d6eaf3e299438b8"
+  },
+  "references_opened": 0,
+  "scheduled": 480
+}

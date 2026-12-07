@@ -1,0 +1,24 @@
+{
+  "ac_prefixes_rechecked": true,
+  "calibration_lock_sha256": "b4e3944effd7206ac644c0ed6d94713cbbd722b58d9e1a78aa3843182c4968e3",
+  "calibration_requests": 800,
+  "evaluation_lock_sha256": "e859658686732508c858d285025ec98d0d78236399dfeba485662446cce10b52",
+  "evaluation_questions": 300,
+  "files": {
+    "audit.json": "5371b9dce0e3df0d4ebd0688ee1fa7b0a258748c33eb08fa7f777037696605ef",
+    "cases.csv.gz": "327c5fac9ac18761734c99a2a7f0b12c22e8554d5e73c3f6a30959789cf880c7",
+    "invalid-candidates.csv.gz": "8bf8cf9e846a1cab0ad23b31265d9b968f76c73ee3a735b5da22a72f437ac530",
+    "paired.csv": "26a342c4268d8d54d22a65bc60d70b69e81c29c388bcfe1a21b12ba7ad2a6962",
+    "policies.csv": "aa075b2e5b9549ba40ab8421cd3c7f28bddb4a09153d45e849b917aed6d24e15",
+    "strata.csv": "949d9a379e765a822f781932b6da043b048d4bc337bad8e4b87ddefa1477b93d",
+    "summary.json": "d9792390b6277fee79e64399b55f5876560ab29463d24f7ade4a21081c7828d4",
+    "windows.csv.gz": "c6bc71161a57baaaf3f3d57d67d550aa0e034bd85bb86c50b9b0bc67b3a4fac8"
+  },
+  "passed": true,
+  "reporting_adapter": {
+    "docs/ESC_POSTER_SCORING_NOTE.md": "90c487a2a7ccdf029040b162c8e0cc33d7fdd4e77da9ecace7f8da2d3154f94b",
+    "scripts/esc_poster/report.py": "d6c64114f7aaad0a44f8dc3a99ad8e83f8c6ea9df9c67b5e121b59196bdb6ea1",
+    "slurm/esc_poster_report.sh": "66bad7e54364af93b2b15d53fdb72ec53e6b3d77e60c3424718bc272a2c6043a",
+    "tests/test_esc_poster_seed_columns.py": "fc75b69cb989e188afe70373987b6a38f718aae4f4511596417b78f4e0ca9087"
+  }
+}
