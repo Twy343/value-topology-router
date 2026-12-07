@@ -1,0 +1,40 @@
+# Representative live timing on fresh GSM8K questions
+
+480 of 480 randomly scheduled GSM8K development questions have complete, independently executed two-first/four-first pairs. The model was Qwen2.5-7B-Instruct in BF16 on a warm RTX A6000. Both policies had the same 2,048-token per-question cap.
+
+Mean warm latency for two-first minus four-first was **-0.071 seconds** (95% order-stratified interval **-0.205 to +0.067**). The measured half-width was 0.136 seconds against the 0.200-second design target. A negative value favors two-first.
+
+The interval includes both faster and slower mean latency.
+
+| Policy | Correct | Mean input tokens | Mean output tokens | Mean warm seconds | p50 | p90 | p95 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Two-first | 463/480 | 228.4 | 293.7 | 3.852 | 3.390 | 5.539 | 7.256 |
+| Four-first | 463/480 | 431.9 | 549.7 | 3.922 | 3.662 | 5.948 | 7.466 |
+
+Two-first used 46.8% fewer prompt and output tokens combined. It continued past its initial batch on 23/480 questions and took longer on 10.4% of paired visits. The two policies agreed on 476/480 answers including abstentions. Only two-first was correct on 2 questions and only four-first on 2. The common candidate texts matched exactly on 266/480 pairs and their parsed votes on 464/480.
+
+The adjacent-block sensitivity interval was -0.211 to +0.081 seconds across 240 complete blocks. The per-allocation timing means and coverage by execution order are in the [timing table](representative-timing-v1/timing.json).
+
+## Reproduction and resources
+
+From the repository root on Insomnia, run the following command after the prediction lock is committed.
+
+~~~bash
+sbatch --wait slurm/representative_timing.sh verify
+~~~
+
+Slurm charged 3,918 A6000-seconds for this stage, including startup and warmups. Cumulative charge was 55,189 of 57,451. The study has 960 physical starts, 960 paired physical arms and 0 unmatched starts. GPU allocations are listed below.
+
+| Slurm GPU job | State | Allocated seconds |
+|---|---|---:|
+| 14279098 | COMPLETED | 1771 |
+| 14279712 | COMPLETED | 1761 |
+| 14279777 | COMPLETED | 386 |
+
+The manifest retained 2,375 unused GSM8K development IDs. This comparison covers one model, one development distribution and sequential single-GPU requests. It estimates warm per-question latency. Concurrent serving throughput and the choice among refinement, width and tree search require separate experiments.
+
+[Frozen protocol](../docs/REPRESENTATIVE_TIMING_PLAN.md) · [All scheduled questions and measured outcomes](representative-timing-v1/questions.csv) · [Hardware, costs and warmups](representative-timing-v1/hardware.json) · [Prediction lock](representative-timing-v1/prediction-lock.json) · [Verification](representative-timing-v1/verification.json)
+
+Peak allocated GPU memory across recorded job endings was 32.24 GiB. Peak reserved memory was 32.35 GiB. Warmup costs and per-job device records are included in the hardware artifact.
+
+With the representative development comparison complete, the next test should freeze both policies and controls before one scoring pass on untouched evaluation questions. Reopening the separate prompt-based topology hypothesis requires repeatable strategy differences on a harder development panel.

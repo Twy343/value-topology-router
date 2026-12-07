@@ -1,0 +1,183 @@
+{
+  "repeatability": {
+    "both_abstained": 2,
+    "conflicting_parsed": 1,
+    "discordant_ids": [
+      "gsm8k/train/3560",
+      "gsm8k/train/5527"
+    ],
+    "equal_valid": 296,
+    "exact": {
+      "identical_finishes": 300,
+      "identical_lengths": 244,
+      "identical_texts": 238,
+      "identical_votes": 297
+    },
+    "first_batch_sizes": {
+      "3": 2,
+      "4": 298
+    },
+    "first_by_final": {
+      "first_0_final_0": 298,
+      "first_0_final_1": 0,
+      "first_1_final_0": 1,
+      "first_1_final_1": 1
+    },
+    "mismatch": {
+      "count": 2,
+      "denominator": 300,
+      "interval95": [
+        0.0008083864127997956,
+        0.02387349757217372
+      ],
+      "rate": 0.006666666666666667,
+      "upper95": 0.020836230527024657
+    },
+    "pairs": 300,
+    "router_abstained_only": 0,
+    "router_correct": 289,
+    "router_only_correct": 1,
+    "same_answers": 298,
+    "unanimity_abstained_only": 1,
+    "unanimity_correct": 288,
+    "unanimity_only_correct": 0
+  },
+  "transfer": {
+    "correctness_directions": {
+      "fixed_two": {
+        "only_comparator": 1,
+        "only_pair": 4
+      },
+      "four": {
+        "only_comparator": 0,
+        "only_pair": 0
+      },
+      "full": {
+        "only_comparator": 0,
+        "only_pair": 0
+      }
+    },
+    "early_agreement_wrong": 7,
+    "early_agreements": 278,
+    "early_correct_four_wrong": 0,
+    "early_correct_full_wrong": 0,
+    "early_wrong_four_correct": 0,
+    "early_wrong_full_correct": 0,
+    "fidelity_bound_pass": true,
+    "four_first_probability": 0.13327502829509208,
+    "mean_tokens_saved": 455.6,
+    "mean_tokens_saved_ci95": [
+      435.03950000000003,
+      475.69766666666663
+    ],
+    "mismatch_vs_four": {
+      "count": 0,
+      "denominator": 300,
+      "interval95": [
+        0.0,
+        0.012220974694293618
+      ],
+      "rate": 0.0,
+      "upper95": 0.009936081944457609
+    },
+    "mismatch_vs_full": {
+      "count": 0,
+      "denominator": 300,
+      "interval95": [
+        0.0,
+        0.012220974694293618
+      ],
+      "rate": 0.0,
+      "upper95": 0.009936081944457609
+    },
+    "pilot_screen": true,
+    "policies": {
+      "beta": {
+        "abstained": 2,
+        "correct": 284,
+        "different_from_four": 0,
+        "different_from_full": 0,
+        "mean": {
+          "calls": 4.163333333333333,
+          "input_tokens": 466.69666666666666,
+          "output_tokens": 580.6733333333333,
+          "rounds": 4.163333333333333,
+          "tokens": 1047.37
+        },
+        "total_tokens": 314211
+      },
+      "fixed_two": {
+        "abstained": 4,
+        "correct": 281,
+        "different_from_four": 5,
+        "different_from_full": 5,
+        "mean": {
+          "calls": 2.0,
+          "input_tokens": 224.41333333333333,
+          "output_tokens": 276.5366666666667,
+          "rounds": 1.0,
+          "tokens": 500.95
+        },
+        "total_tokens": 150285
+      },
+      "four_first": {
+        "abstained": 2,
+        "correct": 284,
+        "different_from_four": 0,
+        "different_from_full": 0,
+        "mean": {
+          "calls": 4.073333333333333,
+          "input_tokens": 456.0733333333333,
+          "output_tokens": 565.9166666666666,
+          "rounds": 1.0433333333333332,
+          "tokens": 1021.99
+        },
+        "total_tokens": 306597
+      },
+      "full": {
+        "abstained": 2,
+        "correct": 284,
+        "different_from_four": 0,
+        "different_from_full": 0,
+        "mean": {
+          "calls": 7.413333333333333,
+          "input_tokens": 803.98,
+          "output_tokens": 940.2033333333334,
+          "rounds": 3.28,
+          "tokens": 1744.1833333333334
+        },
+        "total_tokens": 523255
+      },
+      "pair_start": {
+        "abstained": 2,
+        "correct": 284,
+        "different_from_four": 0,
+        "different_from_full": 0,
+        "mean": {
+          "calls": 2.2266666666666666,
+          "input_tokens": 250.49333333333334,
+          "output_tokens": 315.89666666666665,
+          "rounds": 1.1166666666666667,
+          "tokens": 566.39
+        },
+        "total_tokens": 169917
+      }
+    },
+    "questions": 300,
+    "random": {
+      "abstained": 3.733449943409816,
+      "correct": 281.39982508488526,
+      "different_from_four": 4.33362485852454,
+      "different_from_full": 4.33362485852454,
+      "mean": {
+        "calls": 2.2763235586651573,
+        "input_tokens": 255.28782638817435,
+        "output_tokens": 315.1037943547004,
+        "rounds": 1.0057752512261207,
+        "tokens": 570.3916207428748
+      },
+      "total_tokens": 171117.48622286244
+    },
+    "savings_fraction": 0.4457969256059257
+  }
+}

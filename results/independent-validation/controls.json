@@ -1,0 +1,82 @@
+{
+  "router": {
+    "calibrated_random": {
+      "conditional_bootstrap95_pp": [
+        0.0,
+        2.0223582673114517
+      ],
+      "expected_correct": 287.39982508488526,
+      "expected_four_rate": 0.13327502829509208,
+      "mean_tokens": 560.4967626641973,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 0.8667249717049078
+    },
+    "panel_cost_matched_random": {
+      "conditional_bootstrap95_pp": [
+        0.0,
+        2.178572784167152
+      ],
+      "expected_correct": 287.19897784892794,
+      "expected_four_rate": 0.06632594964264901,
+      "mean_tokens": 527.18,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 0.9336740503573508
+    },
+    "prompt_length": {
+      "conditional_bootstrap95_pp": [
+        0.0,
+        2.3333333333333335
+      ],
+      "expected_correct": 287.0,
+      "expected_four_rate": 0.07,
+      "gains": 3,
+      "losses": 0,
+      "mean_tokens": 540.71,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 1.0
+    }
+  },
+  "unanimity": {
+    "calibrated_random": {
+      "conditional_bootstrap95_pp": [
+        0.288908323901636,
+        2.311266591213088
+      ],
+      "expected_correct": 286.53310011318035,
+      "expected_four_rate": 0.13327502829509208,
+      "mean_tokens": 560.7273284631477,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 1.155633295606544
+    },
+    "panel_cost_matched_random": {
+      "conditional_bootstrap95_pp": [
+        0.30880703815448696,
+        2.4704563052358957
+      ],
+      "expected_correct": 286.29431554214614,
+      "expected_four_rate": 0.07357888553653913,
+      "mean_tokens": 530.9166666666666,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 1.2352281526179478
+    },
+    "prompt_length": {
+      "conditional_bootstrap95_pp": [
+        0.33333333333333337,
+        2.666666666666667
+      ],
+      "expected_correct": 286.0,
+      "expected_four_rate": 0.07,
+      "gains": 4,
+      "losses": 0,
+      "mean_tokens": 540.71,
+      "n": 300,
+      "two_first_correct": 290,
+      "two_first_minus_control_pp": 1.3333333333333335
+    }
+  }
+}

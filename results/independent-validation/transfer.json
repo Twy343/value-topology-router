@@ -1,0 +1,138 @@
+{
+  "across_streams_two_first": {
+    "different": 1,
+    "disagreement_bounds": [
+      0.0033333333333333335,
+      0.0033333333333333335
+    ],
+    "disagreement_wilson95": [
+      0.0005886577218511581,
+      0.01863669369453123
+    ],
+    "identified": 300,
+    "missing": 0,
+    "same": 299,
+    "total": 300
+  },
+  "prediction_sha256": "54514b65645f801ace4ec49d58eaea7c215aa49247d4849c4ea539845cbbf072",
+  "router": {
+    "accuracy_vs_fixed_two": {
+      "gains": 3,
+      "losses": 0,
+      "n": 300
+    },
+    "accuracy_vs_four_first": {
+      "gains": 0,
+      "losses": 0,
+      "n": 300
+    },
+    "different": 0,
+    "disagreement_bounds": [
+      0.0,
+      0.0
+    ],
+    "disagreement_wilson95": [
+      0.0,
+      0.012642971224546029
+    ],
+    "identified": 300,
+    "missing": 0,
+    "policies": {
+      "fixed_two": {
+        "abstentions": 2,
+        "correct": 287,
+        "extra_rounds": 0,
+        "identified": 300,
+        "input_tokens": 64846,
+        "output_tokens": 83406
+      },
+      "four_first": {
+        "abstentions": 2,
+        "correct": 290,
+        "extra_rounds": 4,
+        "identified": 300,
+        "input_tokens": 129949,
+        "output_tokens": 167596
+      },
+      "pair_start": {
+        "abstentions": 2,
+        "correct": 290,
+        "extra_rounds": 12,
+        "identified": 300,
+        "input_tokens": 68488,
+        "output_tokens": 89666
+      }
+    },
+    "same": 300,
+    "tokens_per_identified_pair": {
+      "bootstrap95": [
+        0.4498812385316391,
+        0.4848843295833887
+      ],
+      "four": 991.8166666666667,
+      "fraction_saved": 0.46847031541447515,
+      "two": 527.18
+    },
+    "total": 300
+  },
+  "unanimity": {
+    "accuracy_vs_fixed_two": {
+      "gains": 4,
+      "losses": 0,
+      "n": 300
+    },
+    "accuracy_vs_four_first": {
+      "gains": 0,
+      "losses": 0,
+      "n": 300
+    },
+    "different": 0,
+    "disagreement_bounds": [
+      0.0,
+      0.0
+    ],
+    "disagreement_wilson95": [
+      0.0,
+      0.012642971224546029
+    ],
+    "identified": 300,
+    "missing": 0,
+    "policies": {
+      "fixed_two": {
+        "abstentions": 3,
+        "correct": 286,
+        "extra_rounds": 0,
+        "identified": 300,
+        "input_tokens": 64846,
+        "output_tokens": 83406
+      },
+      "four_first": {
+        "abstentions": 3,
+        "correct": 290,
+        "extra_rounds": 5,
+        "identified": 300,
+        "input_tokens": 130191,
+        "output_tokens": 167873
+      },
+      "pair_start": {
+        "abstentions": 3,
+        "correct": 290,
+        "extra_rounds": 13,
+        "identified": 300,
+        "input_tokens": 68972,
+        "output_tokens": 90303
+      }
+    },
+    "same": 300,
+    "tokens_per_identified_pair": {
+      "bootstrap95": [
+        0.44717360981787635,
+        0.48250804182273216
+      ],
+      "four": 993.5466666666666,
+      "fraction_saved": 0.4656348972032852,
+      "two": 530.9166666666666
+    },
+    "total": 300
+  }
+}

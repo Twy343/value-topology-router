@@ -1,0 +1,32 @@
+{
+  "run_id": "pair-start-replay-v1",
+  "plan": "docs/PAIR_START_REPLAY_PLAN.md",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "development_questions": 232,
+  "development_requests": 800,
+  "transfer_questions": 300,
+  "repeatability_pairs": 300,
+  "token_budget": 2048,
+  "answer_tokens": 320,
+  "width_max": 24,
+  "max_num_seqs": 4,
+  "max_model_len": 2048,
+  "margin": 2,
+  "beta_threshold_numerator": 19,
+  "beta_threshold_denominator": 20,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 951731,
+  "exploratory_token_saving": 0.15,
+  "target_disagreement": 0.01,
+  "stage_gpu_seconds": 0,
+  "new_ids": 0,
+  "inputs": {
+    "configs/sampling-router-v1.json": "361af0707b7357773449c47a74e9aed06ad47368a577dea4e6eb026a0dc13c2e",
+    "configs/live-sampling-router-v1.json": "76fbd8274461a3ba92702edab4d1d725fbbdfb7b49833f9fb17c20c550dd80e3",
+    "reports/sampling-router-v1/model.json": "84c53550ca915eaa7bd6f9db785919c8c06a1688e92479352c9b22258805c468",
+    "reports/sampling-router-v1/prediction-lock.json": "c96620081e3dfa549eced2a5070d93ec170665448c1c329101f1a2664ca1448e",
+    "reports/live-sampling-router-v1/prediction-lock.json": "45ec94cd7f5d7bb6845d4e2bf01d625f2478bd5884ea5fef9e661f0ed4dc7a8b",
+    "reports/live-sampling-router-v1/verification.json": "a713a79dc237442b3a6bbd8a0e8258b4bdf37ec3d3089abc7493c850691369f3"
+  }
+}

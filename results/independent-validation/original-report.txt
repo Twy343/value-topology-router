@@ -1,0 +1,52 @@
+# Full-report experiments on adaptive sampling
+
+On a separate 300-question GSM8K development panel, starting with two candidates and continuing on disagreement returned the same 300 answers as starting with four. Both scored **290/300**. Two-first used **527.2** input-plus-output tokens per question against **991.8** for four-first, a **46.85% reduction** (95% question-bootstrap interval **44.99% to 48.49%**). Across separate physical candidate streams on those same questions, the two-first answer repeated on 299/300. These results strengthen the case for testing the frozen sampling rule on a representative live workload. [Prespecified analysis](../docs/REPORT_VALIDATION_PLAN.md) · [Predictions committed before scoring](report-validation-v1/prediction-lock.json) · [Per-question results](report-validation-v1/replay.csv)
+
+## Which decisions benefited from more sampling?
+
+| Primary stream, 300 questions | Correct / 300 | Mean input + output tokens per question |
+|---|---:|---:|
+| Always stop after two | 287 | 494.2 |
+| Route on agreement after two | **290** | **527.2** |
+| Start with four and apply the frozen margin rule | 290 | 991.8 |
+| Route longer prompts to four-first | 287 | 540.7 |
+| Random, probability fixed on calibration | 287.40 expected | 560.5 expected |
+| Random, matched to the observed adaptive token cost | 287.20 expected | 527.2 expected |
+
+On the primary stream, two-first requested another batch on 12/300 questions and gained three correct answers over always stopping after two, with zero losses. The prompt-length control sent 21/300 questions to four-first. It missed all three gains. The paired accuracy difference against prompt length was +1.00 percentage point (95% question-bootstrap interval 0.00 to +2.33). At equal expected tokens the advantage against random allocation was +0.93 points (0.00 to +2.18). Three outcomes drive the primary comparison. The random scores are expectations over policy assignments. [Comparison estimates and intervals](report-validation-v1/controls.json) · [Per-question expected costs and outcomes](report-validation-v1/controls.csv)
+
+The prompt-length and random comparisons were added after we saw aggregate replay accuracy and cost. The cutoff of **143 prompt tokens** and deployable random probability of **13.33%** used costs from 232 separate calibration questions (800 requests, seeds averaged within question). Both choices were committed before scoring those allocations. The second random comparator used a **6.63%** mixing probability to match aggregate primary-panel cost retrospectively. [Secondary protocol](../docs/REPORT_ROUTING_CONTROLS.md) · [Frozen decisions](report-validation-v1/control-decisions.json)
+
+The sensitivity stream yielded 290/300 for both two-first and four-first, the same 300 answers within that stream, and 46.56% lower token cost (44.72% to 48.25%). Always-two and the length rule scored 286. Both streams cover the same 300 questions. All prefixes were reconstructible. The two-sided 95% Wilson interval for within-stream disagreement on either source was 0 to 1.26%. Changing the physical source changed one two-first answer. The original 300-question transfer and this 300-question panel share zero IDs and zero normalized question texts. This is a second development panel for the two-first comparison. The candidates on this panel were physically generated in batches beginning with four, so the replay yields prefix costs and answer comparisons. Live timing for a batch of two requires independent generation. [Transfer totals](report-validation-v1/transfer.json) · [Earlier independent timing](PAIR_START_LIVE_RESULTS.md)
+
+## How large should the live timing comparison be?
+
+The planned endpoint is mean warm request latency in seconds, two-first minus four-first, on uniformly drawn fresh questions. The original archive had 22/300 questions requiring another batch (7.33%, Wilson interval 4.89% to 10.85%). The timing simulation resampled 22 complete matched blocks with both execution orders kept together. It included the variance from encountering a rare, slow continuation. The 24-question uniform pilot gave a mean difference of −0.114 seconds, with only one continuation. The new estimator reproduced its measured mean from all 48 physical requests. [Sizing inputs and estimates](report-validation-v1/sizing.json) · [Timing preflight](report-validation-v1/timing-preflight.json)
+
+| Fresh pairs | Projected 95% half-width at 7.33% | Projected half-width at 10.85% | Suggested A6000 stage cap |
+|---:|---:|---:|---:|
+| 160 | 0.290 s | 0.343 s | 37 min |
+| 240 | 0.237 s | 0.280 s | 52 min |
+| 320 | 0.205 s | 0.242 s | 70 min |
+| **480** | **0.167 s** | **0.198 s** | **103 min** |
+
+**480 was the smallest tested size meeting the ±0.20-second target across all three prevalence scenarios.** The table uses the 90th percentile of the resampled variance estimates. The spending estimate includes 15% extra scientific time, 200 seconds of overhead per projected allocation and 60 seconds of final headroom. The prior measured setup times were 39 and 155 seconds. Sampling uncertainty in 22 matched blocks, the choice of prompt-length-matched controls and changes in hardware load can move the achieved interval. No new live latency or aggregate speed advantage was measured in this stage. [Entire sizing grid](report-validation-v1/precision.csv) · [Prospective randomization and endpoints](../docs/REPRESENTATIVE_TIMING_PLAN.md)
+
+## Research sequence for the full report
+
+1. **Measure representative latency.** Run the two frozen policies independently on each fresh question, counterbalance order and warm both batch shapes. Report the signed paired mean, p95 latency by policy, natural continuation rate, token costs and answer changes. The 480-question design would raise the cumulative ceiling from 51,393 to 57,451 allocated A6000-seconds, based on 51,271 already charged. The cheaper 320-question design would require 55,471. [Live protocol](../docs/REPRESENTATIVE_TIMING_PLAN.md)
+2. **Test whether the original topology choice has measurable value on harder math.** Start with a disjoint, automatically gradable development panel, four seeds per question, a single response and the three fixed enhanced strategies under a common cap. Reuse the registered 24-question discovery gate: at least four questions with the same unique winner across seed halves, at least two winning strategies represented, and split-half selection beating the best fixed comparator on the other half. The earlier GSM8K topology panel yielded zero stable unique winners. Price a larger panel and a model fit only after a pass. Record verifier and hidden-state extraction costs separately. [Original gate](../docs/SIX_HOUR_RESEARCH_PLAN.md) · [Prior results](REPEAT_STUDY_RESULTS.md)
+3. **Lock the report policy and evaluate it once on untouched questions.** For adaptive sampling, compare with single, always-two, four-first and an a priori calibrated random or prompt-length rule. Reserve the final benchmark until policies, scoring and resource limits are fixed. If the harder-panel topology gate passes, calibrate any contextual model on separate problems and evaluate its realized accuracy and total cost against simple routing there as well.
+
+## Resources and reproduction
+
+These CPU experiments used existing archives and preserved all 2,855 unused GSM8K development IDs. Model generation used Qwen/Qwen2.5-7B-Instruct revision `a09a35458c702b33eeacc393d103063234e8bc28` in the source experiments. The pinned GSM8K revision is `740312add88f781978c0658806c59bc2815b9866`. Prediction lock `794f688` and secondary control lock `0f062ed` precede their respective scoring runs. Inputs and resolved settings are pinned in the [study configuration](../configs/report-validation-v1.json).
+
+From the repository root on Insomnia, the first command recalculates sizing, both physical-source replays, numerical scoring and the secondary controls, then runs the tests. The second checks the prospective timing estimator and randomization, using the historical uniform pilot. Each replay compares regenerated artifacts byte for byte.
+
+~~~bash
+sbatch --wait slurm/report_validation_extra.sh verify
+sbatch --wait slurm/representative_timing_preflight.sh
+~~~
+
+Nine CPU-only jobs completed with **74 allocated CPU core-seconds, zero new GPU-seconds and zero outstanding jobs**. Job `14278935` regenerated both experiments and the secondary comparison from their archived inputs. Job `14278946` passed all 145 tests and reproduced the historical pilot mean. The ledger closed at **51,271 of 51,393 A6000-seconds**, leaving **122**. Current project footprint was 26.39 GB allocated across 83,119 inodes. [Slurm accounting](report-validation-v1/terminal-accounting.json) · [Storage and quotas](report-validation-v1/storage.json)
