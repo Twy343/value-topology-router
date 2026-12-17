@@ -1,0 +1,13 @@
+group,method,n,continued,changed,newly_parseable,correct_recovered,gains,losses
+valid_agree,pair_start,313,0,0,0,0,0,0
+valid_agree,missing_only,313,0,0,0,0,0,0
+valid_agree,esc2,313,0,0,0,0,0,0
+valid_conflict,pair_start,30,30,13,0,0,6,2
+valid_conflict,missing_only,30,0,0,0,0,0,0
+valid_conflict,esc2,30,30,13,0,0,6,2
+one_valid,pair_start,9,9,0,0,0,0,0
+one_valid,missing_only,9,0,0,0,0,0,0
+one_valid,esc2,9,9,0,0,0,0,0
+neither_valid,pair_start,4,4,3,3,2,2,0
+neither_valid,missing_only,4,4,3,3,2,2,0
+neither_valid,esc2,4,4,3,3,2,2,0

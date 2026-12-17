@@ -1,0 +1,17 @@
+{
+  "matplotlib": "3.11.2",
+  "numpy": "2.2.6",
+  "products": {
+    "figure.pdf": "7614ca23e0022c35265ead94ec15b10b3a7562e3aad61ac6c08cdf9ae3db21cb",
+    "figure.png": "c5f5eef6aea64327694e7b14621d070f7eb8fc414e395d08b7422c910fc096c2",
+    "table.pdf": "7eba32d1f748bb5cac4849665f0ec487aa29372e1045cda336cfb32e77bd0d3a",
+    "table.png": "cd9ae6dacdbdc0c31b93c0abeb83583fa52bdc715b5fb7f10227f8af604fb903",
+    "table.tex": "5b8319f86fe985a89277efcfd69b792b7f039ca163b55bc20ac32d8620280043"
+  },
+  "raster_dpi": 300,
+  "renderer": "6333fe0117fa08ce30eaa63af36afeccc2e787a5a4ada1d9718ef5e1eeaf0664",
+  "sources": {
+    "paired.csv": "26a342c4268d8d54d22a65bc60d70b69e81c29c388bcfe1a21b12ba7ad2a6962",
+    "policies.csv": "aa075b2e5b9549ba40ab8421cd3c7f28bddb4a09153d45e849b917aed6d24e15"
+  }
+}

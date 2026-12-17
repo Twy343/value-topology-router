@@ -1,0 +1,20 @@
+{
+  "all_questions": 1319,
+  "base_questions": 384,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 6172913,
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "disagreement_bound": 0.01,
+  "last_new_submission_utc": "2026-12-07T12:44:35+00:00",
+  "max_chunk_seconds": 1800,
+  "min_allocation_seconds": 180,
+  "min_question_start_seconds": 40,
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "opening_gpu_seconds": 55189,
+  "previous_release": "2feba35b7466153c5d854f57e19be9be33bc442b",
+  "protocol": "docs/HELDOUT_STOPPING_PLAN.md",
+  "run_id": "heldout-stopping-v1",
+  "salt": "heldout-stopping-v1/gsm8k/6172912",
+  "test_parquet_sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59",
+  "timed_questions": 64
+}

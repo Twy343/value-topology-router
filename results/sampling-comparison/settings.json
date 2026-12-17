@@ -1,0 +1,17 @@
+{
+  "run_id": "esc-poster-v1",
+  "plan": "docs/ESC_POSTER_PROTOCOL.md",
+  "proposal": "docs/POSTER_PRIOR_ART_PROPOSAL.md",
+  "historical_revision": "6cc2bd10579f5d49c21354b5a31c13ca9b481a0f",
+  "policy_config": "configs/pair-start-replay-v1.json",
+  "archive_config": "configs/sampling-router-v1.json",
+  "old_dir": "reports/pair-start-replay-v1",
+  "calibration_questions": 232,
+  "calibration_requests": 800,
+  "evaluation_questions": 300,
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 6172911,
+  "esc_windows": [5, 2],
+  "allowed_gpu_seconds": 0,
+  "new_question_ids": 0
+}

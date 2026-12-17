@@ -1,0 +1,746 @@
+{
+  "agreement": 142,
+  "both_missing": 27,
+  "both_seeds": 108,
+  "decision": "complete",
+  "diagnostics": {
+    "band": {
+      "0": {
+        "excluded": 0,
+        "four_correct": 60,
+        "gains": 3,
+        "losses": 1,
+        "questions": 36,
+        "scored": 72,
+        "seconds": 1.0618843876111113,
+        "tokens": 884.9583333333334,
+        "two_correct": 58,
+        "visits": 72,
+        "widening_gains": 2,
+        "widening_losses": 0
+      },
+      "1": {
+        "excluded": 0,
+        "four_correct": 21,
+        "gains": 4,
+        "losses": 1,
+        "questions": 36,
+        "scored": 72,
+        "seconds": 0.819430500041667,
+        "tokens": 1345.138888888889,
+        "two_correct": 18,
+        "visits": 72,
+        "widening_gains": 1,
+        "widening_losses": 1
+      },
+      "2": {
+        "excluded": 0,
+        "four_correct": 15,
+        "gains": 4,
+        "losses": 6,
+        "questions": 36,
+        "scored": 72,
+        "seconds": 1.0027202965972222,
+        "tokens": 1641.361111111111,
+        "two_correct": 17,
+        "visits": 72,
+        "widening_gains": 3,
+        "widening_losses": 0
+      }
+    },
+    "job": {
+      "14450101": {
+        "excluded": 0,
+        "four_correct": 30,
+        "gains": 3,
+        "losses": 1,
+        "questions": 29,
+        "scored": 57,
+        "seconds": 0.8926617886666669,
+        "tokens": 1293.6842105263158,
+        "two_correct": 28,
+        "visits": 57,
+        "widening_gains": 2,
+        "widening_losses": 0
+      },
+      "14451253": {
+        "excluded": 0,
+        "four_correct": 24,
+        "gains": 3,
+        "losses": 2,
+        "questions": 30,
+        "scored": 59,
+        "seconds": 0.9619006752033897,
+        "tokens": 1272.8813559322034,
+        "two_correct": 23,
+        "visits": 59,
+        "widening_gains": 1,
+        "widening_losses": 0
+      },
+      "14452900": {
+        "excluded": 0,
+        "four_correct": 26,
+        "gains": 1,
+        "losses": 2,
+        "questions": 30,
+        "scored": 59,
+        "seconds": 1.0435629491864409,
+        "tokens": 1298,
+        "two_correct": 27,
+        "visits": 59,
+        "widening_gains": 1,
+        "widening_losses": 1
+      },
+      "14461149": {
+        "excluded": 0,
+        "four_correct": 16,
+        "gains": 4,
+        "losses": 3,
+        "questions": 21,
+        "scored": 41,
+        "seconds": 0.9377184749512196,
+        "tokens": 1300.560975609756,
+        "two_correct": 15,
+        "visits": 41,
+        "widening_gains": 2,
+        "widening_losses": 0
+      }
+    },
+    "native_prefix": {
+      "agree": {
+        "excluded": 0,
+        "four_correct": 73,
+        "gains": 2,
+        "losses": 3,
+        "questions": 51,
+        "scored": 85,
+        "seconds": 1.3125251431529412,
+        "tokens": 995.0470588235294,
+        "two_correct": 74,
+        "visits": 85,
+        "widening_gains": 2,
+        "widening_losses": 1
+      },
+      "both_missing": {
+        "excluded": 0,
+        "four_correct": 2,
+        "gains": 2,
+        "losses": 0,
+        "questions": 27,
+        "scored": 42,
+        "seconds": 0.23409439697619078,
+        "tokens": 1730.5238095238096,
+        "two_correct": 0,
+        "visits": 42,
+        "widening_gains": 0,
+        "widening_losses": 0
+      },
+      "disagree": {
+        "excluded": 0,
+        "four_correct": 12,
+        "gains": 6,
+        "losses": 1,
+        "questions": 34,
+        "scored": 46,
+        "seconds": 1.8746615917826088,
+        "tokens": 1226.0652173913043,
+        "two_correct": 7,
+        "visits": 46,
+        "widening_gains": 3,
+        "widening_losses": 0
+      },
+      "one_valid": {
+        "excluded": 0,
+        "four_correct": 9,
+        "gains": 1,
+        "losses": 4,
+        "questions": 34,
+        "scored": 43,
+        "seconds": 0.00045344658139541964,
+        "tokens": 1513.6046511627908,
+        "two_correct": 12,
+        "visits": 43,
+        "widening_gains": 1,
+        "widening_losses": 0
+      }
+    },
+    "order": {
+      "24": {
+        "excluded": 0,
+        "four_correct": 48,
+        "gains": 6,
+        "losses": 3,
+        "questions": 108,
+        "scored": 108,
+        "seconds": 0.9249170629537038,
+        "tokens": 1289.111111111111,
+        "two_correct": 45,
+        "visits": 108,
+        "widening_gains": 1,
+        "widening_losses": 0
+      },
+      "42": {
+        "excluded": 0,
+        "four_correct": 48,
+        "gains": 5,
+        "losses": 5,
+        "questions": 108,
+        "scored": 108,
+        "seconds": 0.9977730598796297,
+        "tokens": 1291.861111111111,
+        "two_correct": 48,
+        "visits": 108,
+        "widening_gains": 5,
+        "widening_losses": 1
+      }
+    },
+    "prefix": {
+      "agree": {
+        "excluded": 0,
+        "four_correct": 75,
+        "gains": 3,
+        "losses": 1,
+        "questions": 53,
+        "scored": 89,
+        "seconds": 0.9857768598426968,
+        "tokens": 983.0449438202247,
+        "two_correct": 73,
+        "visits": 89,
+        "widening_gains": 0,
+        "widening_losses": 0
+      },
+      "both_missing": {
+        "excluded": 0,
+        "four_correct": 0,
+        "gains": 0,
+        "losses": 1,
+        "questions": 26,
+        "scored": 41,
+        "seconds": 0.3987284456341464,
+        "tokens": 1809.439024390244,
+        "two_correct": 1,
+        "visits": 41,
+        "widening_gains": 0,
+        "widening_losses": 0
+      },
+      "disagree": {
+        "excluded": 0,
+        "four_correct": 11,
+        "gains": 7,
+        "losses": 4,
+        "questions": 34,
+        "scored": 45,
+        "seconds": 1.2645676193333335,
+        "tokens": 1199.0666666666666,
+        "two_correct": 8,
+        "visits": 45,
+        "widening_gains": 5,
+        "widening_losses": 1
+      },
+      "one_valid": {
+        "excluded": 0,
+        "four_correct": 10,
+        "gains": 1,
+        "losses": 2,
+        "questions": 35,
+        "scored": 41,
+        "seconds": 1.138121551195122,
+        "tokens": 1539.2439024390244,
+        "two_correct": 11,
+        "visits": 41,
+        "widening_gains": 1,
+        "widening_losses": 0
+      }
+    },
+    "seed": {
+      "1729": {
+        "excluded": 0,
+        "four_correct": 48,
+        "gains": 5,
+        "losses": 5,
+        "questions": 108,
+        "scored": 108,
+        "seconds": 1.159256526925926,
+        "tokens": 1291.0092592592594,
+        "two_correct": 48,
+        "visits": 108,
+        "widening_gains": 3,
+        "widening_losses": 1
+      },
+      "2718": {
+        "excluded": 0,
+        "four_correct": 48,
+        "gains": 6,
+        "losses": 3,
+        "questions": 108,
+        "scored": 108,
+        "seconds": 0.7634335959074076,
+        "tokens": 1289.962962962963,
+        "two_correct": 45,
+        "visits": 108,
+        "widening_gains": 3,
+        "widening_losses": 0
+      }
+    }
+  },
+  "differences": {
+    "agreement": {
+      "ci95": [
+        0.5925925925925926,
+        0.7222222222222222
+      ],
+      "draws": 10000,
+      "mean": 0.6574074074074074
+    },
+    "both_missing": {
+      "ci95": [
+        0.07407407407407407,
+        0.18055555555555555
+      ],
+      "draws": 10000,
+      "mean": 0.125
+    },
+    "parsed_either": {
+      "ci95": [
+        0.37962962962962965,
+        0.5231481481481481
+      ],
+      "draws": 10000,
+      "mean": 0.44907407407407407
+    },
+    "text_either": {
+      "ci95": [
+        0.8518518518518519,
+        0.9398148148148148
+      ],
+      "draws": 10000,
+      "mean": 0.8981481481481481
+    },
+    "two_vote": {
+      "ci95": [
+        0.25925925925925924,
+        0.37962962962962965
+      ],
+      "draws": 10000,
+      "mean": 0.3194444444444444
+    }
+  },
+  "four_minus_two": {
+    "batch_seconds": {
+      "ci95": [
+        0.7039381737588479,
+        1.2220405516767001
+      ],
+      "draws": 10000,
+      "mean": 0.9601798966204688
+    },
+    "correct": {
+      "ci95": [
+        -0.027777777777777776,
+        0.05555555555555555
+      ],
+      "draws": 10000,
+      "mean": 0.013888888888888888
+    },
+    "decision_ms": {
+      "ci95": [
+        0.03161744050925926,
+        0.053959718055555536
+      ],
+      "draws": 10000,
+      "mean": 0.04350122222222222
+    },
+    "exhausted": {
+      "ci95": [
+        0.24537037037037038,
+        0.37037037037037035
+      ],
+      "draws": 10000,
+      "mean": 0.3055555555555556
+    },
+    "extraction_tokens": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "mean": 0.0
+    },
+    "input_tokens": {
+      "ci95": [
+        243.29583333333335,
+        268.2412037037037
+      ],
+      "draws": 10000,
+      "mean": 255.55555555555554
+    },
+    "missing": {
+      "ci95": [
+        -0.09722222222222222,
+        -0.023148148148148147
+      ],
+      "draws": 10000,
+      "mean": -0.06018518518518518
+    },
+    "output_tokens": {
+      "ci95": [
+        986.8833333333333,
+        1084.233912037037
+      ],
+      "draws": 10000,
+      "mean": 1034.9305555555557
+    },
+    "permuted": {
+      "ci95": [
+        0.010802469135802469,
+        0.04552469135802469
+      ],
+      "draws": 10000,
+      "mean": 0.027391975308641976
+    },
+    "permuted_minus_recorded": {
+      "ci95": [
+        -0.015046296296296299,
+        0.024691358024691357
+      ],
+      "draws": 10000,
+      "mean": 0.004243827160493826
+    },
+    "prefix_correct": {
+      "ci95": [
+        -0.046296296296296294,
+        0.027777777777777776
+      ],
+      "draws": 10000,
+      "mean": -0.009259259259259259
+    },
+    "samples": {
+      "ci95": [
+        2.0,
+        2.0
+      ],
+      "draws": 10000,
+      "mean": 2.0
+    },
+    "seconds": {
+      "ci95": [
+        0.7050853089200233,
+        1.2232183312475695
+      ],
+      "draws": 10000,
+      "mean": 0.9613450614166671
+    },
+    "tie": {
+      "ci95": [
+        -0.10185185185185185,
+        0.046296296296296294
+      ],
+      "draws": 10000,
+      "mean": -0.027777777777777776
+    },
+    "tokens": {
+      "ci95": [
+        1238.5925925925926,
+        1343.29375
+      ],
+      "draws": 10000,
+      "mean": 1290.486111111111
+    },
+    "verifier_tokens": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "mean": 0.0
+    },
+    "widen_vote": {
+      "ci95": [
+        0.0,
+        0.046296296296296294
+      ],
+      "draws": 10000,
+      "mean": 0.023148148148148147
+    }
+  },
+  "gain_orders": 184,
+  "loss_orders": 42,
+  "order_pairs": 5184,
+  "policies": {
+    "four": {
+      "correct": 96,
+      "exhausted": 66,
+      "means": {
+        "batch_seconds": {
+          "ci95": [
+            14.28501225278974,
+            15.426155707150361
+          ],
+          "draws": 10000,
+          "mean": 14.851929965869742
+        },
+        "correct": {
+          "ci95": [
+            0.375,
+            0.5185185185185185
+          ],
+          "draws": 10000,
+          "mean": 0.4444444444444444
+        },
+        "decision_ms": {
+          "ci95": [
+            0.1464414667824074,
+            0.16102576064814814
+          ],
+          "draws": 10000,
+          "mean": 0.15364666203703706
+        },
+        "exhausted": {
+          "ci95": [
+            0.24537037037037038,
+            0.37037037037037035
+          ],
+          "draws": 10000,
+          "mean": 0.3055555555555556
+        },
+        "extraction_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 10000,
+          "mean": 0.0
+        },
+        "input_tokens": {
+          "ci95": [
+            486.5916666666667,
+            536.4824074074074
+          ],
+          "draws": 10000,
+          "mean": 511.1111111111111
+        },
+        "missing": {
+          "ci95": [
+            0.08333333333333333,
+            0.18981481481481483
+          ],
+          "draws": 10000,
+          "mean": 0.13425925925925927
+        },
+        "output_tokens": {
+          "ci95": [
+            1994.7346064814815,
+            2178.1944444444443
+          ],
+          "draws": 10000,
+          "mean": 2085.5
+        },
+        "prefix_correct": {
+          "ci95": [
+            0.35185185185185186,
+            0.49074074074074076
+          ],
+          "draws": 10000,
+          "mean": 0.4212962962962963
+        },
+        "samples": {
+          "ci95": [
+            4.0,
+            4.0
+          ],
+          "draws": 10000,
+          "mean": 4.0
+        },
+        "seconds": {
+          "ci95": [
+            14.28772882888808,
+            15.428979141274304
+          ],
+          "draws": 10000,
+          "mean": 14.854690477236112
+        },
+        "tie": {
+          "ci95": [
+            0.12962962962962962,
+            0.24537037037037038
+          ],
+          "draws": 10000,
+          "mean": 0.18518518518518517
+        },
+        "tokens": {
+          "ci95": [
+            2499.605671296296,
+            2697.1745370370368
+          ],
+          "draws": 10000,
+          "mean": 2596.6111111111113
+        },
+        "verifier_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 10000,
+          "mean": 0.0
+        }
+      },
+      "missing": 29,
+      "prefix_correct": 91,
+      "scored": 216
+    },
+    "two": {
+      "correct": 93,
+      "exhausted": 0,
+      "means": {
+        "batch_seconds": {
+          "ci95": [
+            13.319578110090603,
+            14.474881607871456
+          ],
+          "draws": 10000,
+          "mean": 13.891750069249273
+        },
+        "correct": {
+          "ci95": [
+            0.36574074074074076,
+            0.5
+          ],
+          "draws": 10000,
+          "mean": 0.4305555555555556
+        },
+        "decision_ms": {
+          "ci95": [
+            0.10030595196759258,
+            0.1217644259259259
+          ],
+          "draws": 10000,
+          "mean": 0.11014543981481482
+        },
+        "exhausted": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 10000,
+          "mean": 0.0
+        },
+        "extraction_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 10000,
+          "mean": 0.0
+        },
+        "input_tokens": {
+          "ci95": [
+            243.29583333333335,
+            268.2412037037037
+          ],
+          "draws": 10000,
+          "mean": 255.55555555555554
+        },
+        "missing": {
+          "ci95": [
+            0.1388888888888889,
+            0.25462962962962965
+          ],
+          "draws": 10000,
+          "mean": 0.19444444444444445
+        },
+        "output_tokens": {
+          "ci95": [
+            1003.410300925926,
+            1098.8109953703704
+          ],
+          "draws": 10000,
+          "mean": 1050.5694444444443
+        },
+        "prefix_correct": {
+          "ci95": [
+            0.36574074074074076,
+            0.5
+          ],
+          "draws": 10000,
+          "mean": 0.4305555555555556
+        },
+        "samples": {
+          "ci95": [
+            2.0,
+            2.0
+          ],
+          "draws": 10000,
+          "mean": 2.0
+        },
+        "seconds": {
+          "ci95": [
+            13.321157200018982,
+            14.47648223610255
+          ],
+          "draws": 10000,
+          "mean": 13.893345415819443
+        },
+        "tie": {
+          "ci95": [
+            0.1527777777777778,
+            0.2777777777777778
+          ],
+          "draws": 10000,
+          "mean": 0.21296296296296297
+        },
+        "tokens": {
+          "ci95": [
+            1255.8839120370371,
+            1358.2872685185184
+          ],
+          "draws": 10000,
+          "mean": 1306.125
+        },
+        "verifier_tokens": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 10000,
+          "mean": 0.0
+        }
+      },
+      "missing": 42,
+      "prefix_correct": 93,
+      "scored": 216
+    }
+  },
+  "questions": 108,
+  "scorable_questions": 108,
+  "scorable_visits": 216,
+  "scored_order_pairs": 5184,
+  "sign_changes": 0,
+  "transitions": {
+    "native": {
+      "corrected_number": 9,
+      "lost_number": 7,
+      "lost_to_missing": 1,
+      "recovered_missing": 2,
+      "unchanged_score": 197,
+      "unscored": 0
+    },
+    "prefix": {
+      "corrected_number": 5,
+      "lost_number": 8,
+      "lost_to_missing": 1,
+      "recovered_missing": 2,
+      "unchanged_score": 200,
+      "unscored": 0
+    },
+    "widening": {
+      "corrected_number": 6,
+      "lost_number": 1,
+      "lost_to_missing": 0,
+      "recovered_missing": 0,
+      "unchanged_score": 209,
+      "unscored": 0
+    }
+  },
+  "unscored_ids": [],
+  "visits": 216
+}

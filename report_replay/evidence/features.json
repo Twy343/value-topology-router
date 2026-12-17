@@ -1,0 +1,738 @@
+[
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/3007",
+    "cost": {
+      "input_tokens": 97,
+      "latency_seconds": 0.03234407398849726,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-3007.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/3007",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.347523208707571e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/1280",
+    "cost": {
+      "input_tokens": 101,
+      "latency_seconds": 0.033030234975740314,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-1280.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/1280",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3603340163826945e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/2242",
+    "cost": {
+      "input_tokens": 88,
+      "latency_seconds": 0.031564213801175356,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-2242.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/2242",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.548083990812302e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/7288",
+    "cost": {
+      "input_tokens": 109,
+      "latency_seconds": 0.03385431598871946,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-7288.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14166187520,
+    "peak_reserved_bytes": 14174650368,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/7288",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.523142939433456e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/510",
+    "cost": {
+      "input_tokens": 95,
+      "latency_seconds": 0.0330604650080204,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-510.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14166187520,
+    "peak_reserved_bytes": 14174650368,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/510",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.490322899073362e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4167",
+    "cost": {
+      "input_tokens": 175,
+      "latency_seconds": 0.03598523698747158,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4167.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4167",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.719943040981889e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/6432",
+    "cost": {
+      "input_tokens": 97,
+      "latency_seconds": 0.032544105080887675,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-6432.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14166187520,
+    "peak_reserved_bytes": 14174650368,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/6432",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.448883002623916e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/292",
+    "cost": {
+      "input_tokens": 97,
+      "latency_seconds": 0.031795843970030546,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-292.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/292",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3987128883600235e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/2475",
+    "cost": {
+      "input_tokens": 132,
+      "latency_seconds": 0.03640604694373906,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-2475.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/2475",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.370802780613303e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/1744",
+    "cost": {
+      "input_tokens": 118,
+      "latency_seconds": 0.03304022504016757,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-1744.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14167476736,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/1744",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4855540618300435e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/5318",
+    "cost": {
+      "input_tokens": 114,
+      "latency_seconds": 0.032390904147177935,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-5318.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/5318",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.349453141912818e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/6294",
+    "cost": {
+      "input_tokens": 103,
+      "latency_seconds": 0.032972823828458786,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-6294.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/6294",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.300972912460566e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/79",
+    "cost": {
+      "input_tokens": 81,
+      "latency_seconds": 0.032037283992394805,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-79.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/79",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.311413038522005e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/843",
+    "cost": {
+      "input_tokens": 97,
+      "latency_seconds": 0.0321351638995111,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-843.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14168978944,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/843",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.471594002097845e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/1091",
+    "cost": {
+      "input_tokens": 127,
+      "latency_seconds": 0.03318694490008056,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-1091.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/1091",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.43503400310874e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4886",
+    "cost": {
+      "input_tokens": 85,
+      "latency_seconds": 0.03183811414055526,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4886.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4886",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3088330421596766e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/5279",
+    "cost": {
+      "input_tokens": 96,
+      "latency_seconds": 0.03195452410727739,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-5279.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/5279",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3938029557466506e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/1949",
+    "cost": {
+      "input_tokens": 108,
+      "latency_seconds": 0.032434093998745084,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-1949.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/1949",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.330162890255451e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/938",
+    "cost": {
+      "input_tokens": 123,
+      "latency_seconds": 0.03427355503663421,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-938.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/938",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.414072958752513e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4111",
+    "cost": {
+      "input_tokens": 114,
+      "latency_seconds": 0.03264793404377997,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4111.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14168978944,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4111",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4285629410296676e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/404",
+    "cost": {
+      "input_tokens": 141,
+      "latency_seconds": 0.03715907805599272,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-404.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/404",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4110340531915427e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/2162",
+    "cost": {
+      "input_tokens": 112,
+      "latency_seconds": 0.03293364495038986,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-2162.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14166575104,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/2162",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4524339027702805e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/2606",
+    "cost": {
+      "input_tokens": 113,
+      "latency_seconds": 0.033311994979158044,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-2606.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/2606",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.471423104405403e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/2487",
+    "cost": {
+      "input_tokens": 125,
+      "latency_seconds": 0.03283470496535301,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-2487.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/2487",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.347633803263307e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/3454",
+    "cost": {
+      "input_tokens": 172,
+      "latency_seconds": 0.03629705705679953,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-3454.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/3454",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.329752875491977e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/6052",
+    "cost": {
+      "input_tokens": 98,
+      "latency_seconds": 0.03207940421998501,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-6052.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/6052",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.418353084474802e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4655",
+    "cost": {
+      "input_tokens": 97,
+      "latency_seconds": 0.03217852395027876,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4655.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14167476736,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4655",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4463539961725476e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/3553",
+    "cost": {
+      "input_tokens": 128,
+      "latency_seconds": 0.03299087495543063,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-3553.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14168978944,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/3553",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.4571030884981154e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/6223",
+    "cost": {
+      "input_tokens": 120,
+      "latency_seconds": 0.03350522508844733,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-6223.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/6223",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3318241368979214e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4112",
+    "cost": {
+      "input_tokens": 114,
+      "latency_seconds": 0.03242108412086964,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4112.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4112",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3566729873418806e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/479",
+    "cost": {
+      "input_tokens": 115,
+      "latency_seconds": 0.03275121399201453,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-479.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14176962048,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/479",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.3278129305690526e-05
+  },
+  {
+    "_identity": {
+      "config_hash": "78fd095e7692857ef28303970e57db184cf7cc0d2290f102930126d1515a8083",
+      "source_hash": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f"
+    },
+    "_key": "gsm8k/train/4780",
+    "cost": {
+      "input_tokens": 121,
+      "latency_seconds": 0.0325180240906775,
+      "output_tokens": 0
+    },
+    "extraction": "Transformers full AutoModel forward with layer hook; no KV reuse",
+    "feature_file": "gsm8k-train-4780.npz",
+    "layer": 8,
+    "peak_allocated_bytes": 14170934272,
+    "peak_reserved_bytes": 14195621888,
+    "pooling": "last chat-template token, including assistant generation prefix",
+    "problem_id": "gsm8k/train/4780",
+    "shape": [
+      3584
+    ],
+    "untrained_cpu_mlp_seconds": 4.355133045464754e-05
+  }
+]

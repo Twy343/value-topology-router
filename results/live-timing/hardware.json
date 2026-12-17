@@ -1,0 +1,299 @@
+{
+  "engines": {
+    "end-14279098": {
+      "complete_pairs": 222,
+      "job": "14279098",
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34584686080,
+          "peak_reserved_bytes": 34733031424,
+          "total_bytes": 50897289216
+        }
+      ],
+      "runner_seconds": 1761.0384473279119,
+      "signalled": false,
+      "starting_pair": 0
+    },
+    "end-14279712": {
+      "complete_pairs": 435,
+      "job": "14279712",
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34617890304,
+          "peak_reserved_bytes": 34739322880,
+          "total_bytes": 50897289216
+        }
+      ],
+      "runner_seconds": 1758.2930335849524,
+      "signalled": false,
+      "starting_pair": 222
+    },
+    "end-14279777": {
+      "complete_pairs": 480,
+      "job": "14279777",
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34580450816,
+          "peak_reserved_bytes": 34697379840,
+          "total_bytes": 50897289216
+        }
+      ],
+      "runner_seconds": 381.4384126039222,
+      "signalled": false,
+      "starting_pair": 435
+    },
+    "engine-14279098": {
+      "batch_policy": "within one strategy only; max_num_seqs from config",
+      "cuda_build": "12.8",
+      "eager": true,
+      "hardware": [
+        "NVIDIA RTX A6000, 575.57.08, 49140 MiB"
+      ],
+      "import_seconds": 29.612665347754955,
+      "job_id": "14279098",
+      "load_seconds": 46.6186329270713,
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34540784640,
+          "peak_reserved_bytes": 34603008000,
+          "total_bytes": 50897289216
+        }
+      ],
+      "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "node": "ins084",
+      "prefix_cache": false,
+      "scheduler_config": "SchedulerConfig(runner_type='generate', max_num_batched_tokens=8192, max_num_seqs=4, max_model_len=2048, max_num_partial_prefills=1, max_long_partial_prefills=1, long_prefill_token_threshold=0, num_lookahead_slots=0, cuda_graph_sizes=[8], enable_chunked_prefill=True, is_multimodal_model=False, max_num_encoder_input_tokens=8192, encoder_cache_size=8192, send_delta_data=False, policy='fcfs', chunked_prefill_enabled=True, disable_chunked_mm_input=False, scheduler_cls='vllm.v1.core.sched.scheduler.Scheduler', disable_hybrid_kv_cache_manager=False, async_scheduling=False)",
+      "source_revision": "ea1f7529c90cd828279986c0e10e96b280af89cb",
+      "torch_version": "2.8.0+cu128",
+      "warmup_calls": [
+        {
+          "batch_id": "01f2314c86dd1903",
+          "batch_latency_seconds": 0.1299199890345335,
+          "batch_size": 1,
+          "finish_reason": "stop",
+          "kind": "warmup",
+          "latency_share_seconds": 0.1299199890345335,
+          "max_tokens": 16,
+          "output_tokens": 3,
+          "prompt": "Say hello.",
+          "prompt_tokens": 30,
+          "seed": 0,
+          "text": "Hello!"
+        }
+      ],
+      "warmup_seconds": 0.1393704079091549
+    },
+    "engine-14279712": {
+      "batch_policy": "within one strategy only; max_num_seqs from config",
+      "cuda_build": "12.8",
+      "eager": true,
+      "hardware": [
+        "NVIDIA RTX A6000, 575.57.08, 49140 MiB"
+      ],
+      "import_seconds": 7.926575445570052,
+      "job_id": "14279712",
+      "load_seconds": 25.119474167004228,
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34540784640,
+          "peak_reserved_bytes": 34603008000,
+          "total_bytes": 50897289216
+        }
+      ],
+      "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "node": "ins084",
+      "prefix_cache": false,
+      "scheduler_config": "SchedulerConfig(runner_type='generate', max_num_batched_tokens=8192, max_num_seqs=4, max_model_len=2048, max_num_partial_prefills=1, max_long_partial_prefills=1, long_prefill_token_threshold=0, num_lookahead_slots=0, cuda_graph_sizes=[8], enable_chunked_prefill=True, is_multimodal_model=False, max_num_encoder_input_tokens=8192, encoder_cache_size=8192, send_delta_data=False, policy='fcfs', chunked_prefill_enabled=True, disable_chunked_mm_input=False, scheduler_cls='vllm.v1.core.sched.scheduler.Scheduler', disable_hybrid_kv_cache_manager=False, async_scheduling=False)",
+      "source_revision": "ea1f7529c90cd828279986c0e10e96b280af89cb",
+      "torch_version": "2.8.0+cu128",
+      "warmup_calls": [
+        {
+          "batch_id": "788a9b53531e2838",
+          "batch_latency_seconds": 0.08751542400568724,
+          "batch_size": 1,
+          "finish_reason": "stop",
+          "kind": "warmup",
+          "latency_share_seconds": 0.08751542400568724,
+          "max_tokens": 16,
+          "output_tokens": 3,
+          "prompt": "Say hello.",
+          "prompt_tokens": 30,
+          "seed": 0,
+          "text": "Hello!"
+        }
+      ],
+      "warmup_seconds": 0.09671824285760522
+    },
+    "engine-14279777": {
+      "batch_policy": "within one strategy only; max_num_seqs from config",
+      "cuda_build": "12.8",
+      "eager": true,
+      "hardware": [
+        "NVIDIA RTX A6000, 575.57.08, 49140 MiB"
+      ],
+      "import_seconds": 9.256586845964193,
+      "job_id": "14279777",
+      "load_seconds": 25.328568771947175,
+      "memory": [
+        {
+          "device": "NVIDIA RTX A6000",
+          "peak_allocated_bytes": 34540784640,
+          "peak_reserved_bytes": 34603008000,
+          "total_bytes": 50897289216
+        }
+      ],
+      "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "node": "ins084",
+      "prefix_cache": false,
+      "scheduler_config": "SchedulerConfig(runner_type='generate', max_num_batched_tokens=8192, max_num_seqs=4, max_model_len=2048, max_num_partial_prefills=1, max_long_partial_prefills=1, long_prefill_token_threshold=0, num_lookahead_slots=0, cuda_graph_sizes=[8], enable_chunked_prefill=True, is_multimodal_model=False, max_num_encoder_input_tokens=8192, encoder_cache_size=8192, send_delta_data=False, policy='fcfs', chunked_prefill_enabled=True, disable_chunked_mm_input=False, scheduler_cls='vllm.v1.core.sched.scheduler.Scheduler', disable_hybrid_kv_cache_manager=False, async_scheduling=False)",
+      "source_revision": "ea1f7529c90cd828279986c0e10e96b280af89cb",
+      "torch_version": "2.8.0+cu128",
+      "warmup_calls": [
+        {
+          "batch_id": "c9ead440a062112b",
+          "batch_latency_seconds": 0.08847364317625761,
+          "batch_size": 1,
+          "finish_reason": "stop",
+          "kind": "warmup",
+          "latency_share_seconds": 0.08847364317625761,
+          "max_tokens": 16,
+          "output_tokens": 3,
+          "prompt": "Say hello.",
+          "prompt_tokens": 30,
+          "seed": 0,
+          "text": "Hello!"
+        }
+      ],
+      "warmup_seconds": 0.0975344330072403
+    }
+  },
+  "jobs": [
+    {
+      "charged": 1771,
+      "id": "14279098",
+      "reservation": 1800,
+      "state": "COMPLETED"
+    },
+    {
+      "charged": 1761,
+      "id": "14279712",
+      "reservation": 1800,
+      "state": "COMPLETED"
+    },
+    {
+      "charged": 386,
+      "id": "14279777",
+      "reservation": 1800,
+      "state": "COMPLETED"
+    }
+  ],
+  "physical_starts": 960,
+  "published_arms": 960,
+  "stage_closing_gpu_seconds": 55189,
+  "stage_gpu_seconds": 3918,
+  "stage_remaining_seconds": 2262,
+  "unmatched_arms": 0,
+  "warmups": {
+    "14279098-0.json": {
+      "input_tokens": 160,
+      "job": "14279098",
+      "output_tokens": 100,
+      "seconds": 1.439019155,
+      "sha256": "9ebe69d851631075a5e6c240811bf0e4a908f249a32a4add181367c60f1570c5",
+      "size": 2
+    },
+    "14279098-1.json": {
+      "input_tokens": 320,
+      "job": "14279098",
+      "output_tokens": 213,
+      "seconds": 1.559031196,
+      "sha256": "85845aa24277cba59af218779d02da8d6e6514e6422a4be3fe388ff2b541bee8",
+      "size": 4
+    },
+    "14279098-2.json": {
+      "input_tokens": 320,
+      "job": "14279098",
+      "output_tokens": 215,
+      "seconds": 1.466031015,
+      "sha256": "f0dac06bbf75fb73c5a29f742ad50d4928bb9a169e89ce0a09b1f6d7651c6440",
+      "size": 4
+    },
+    "14279098-3.json": {
+      "input_tokens": 160,
+      "job": "14279098",
+      "output_tokens": 106,
+      "seconds": 1.370498648,
+      "sha256": "2c47ea3b1e145b2e40b1495718986a5466e54cd0ab4ad3c9932b604eeabe3f43",
+      "size": 2
+    },
+    "14279712-0.json": {
+      "input_tokens": 160,
+      "job": "14279712",
+      "output_tokens": 100,
+      "seconds": 1.462672312,
+      "sha256": "e9319315444ac2fb8a6389e80d68c5d41a122580a9dd31bae934168e9c46229d",
+      "size": 2
+    },
+    "14279712-1.json": {
+      "input_tokens": 320,
+      "job": "14279712",
+      "output_tokens": 213,
+      "seconds": 1.608036467,
+      "sha256": "ae45c599bafe9a8dddd15f6bc873ec6dd01601bdfea9f166569fcfc0ed018727",
+      "size": 4
+    },
+    "14279712-2.json": {
+      "input_tokens": 320,
+      "job": "14279712",
+      "output_tokens": 215,
+      "seconds": 1.50784191,
+      "sha256": "6ee244a495e12b3a6f21f4d8e65f0813ea0b90db50d54e735da4b25bfa02ac82",
+      "size": 4
+    },
+    "14279712-3.json": {
+      "input_tokens": 160,
+      "job": "14279712",
+      "output_tokens": 106,
+      "seconds": 1.443850815,
+      "sha256": "ff007d4da1041c8f7c78664d88a3bf5329f2bb9eaedf13f087ed281374746192",
+      "size": 2
+    },
+    "14279777-0.json": {
+      "input_tokens": 160,
+      "job": "14279777",
+      "output_tokens": 100,
+      "seconds": 1.469764347,
+      "sha256": "35af8d24e7bd93f5e9735aa5ad7f0bb38f51a435d4961a975639a8236936ff07",
+      "size": 2
+    },
+    "14279777-1.json": {
+      "input_tokens": 320,
+      "job": "14279777",
+      "output_tokens": 213,
+      "seconds": 1.577162318,
+      "sha256": "9b1301426d9169bb851c1ed16ad4822f746df8fb0ce265d04c57ffed88f0e627",
+      "size": 4
+    },
+    "14279777-2.json": {
+      "input_tokens": 320,
+      "job": "14279777",
+      "output_tokens": 202,
+      "seconds": 1.466315585,
+      "sha256": "5472f9112a85566294ffda05338a2b54f424efc0257a2ec8ed8036b0f1b98548",
+      "size": 4
+    },
+    "14279777-3.json": {
+      "input_tokens": 160,
+      "job": "14279777",
+      "output_tokens": 106,
+      "seconds": 1.389750155,
+      "sha256": "a33b063e7eb976b207b0104f5564e1f004cff8d67ace4e78928bfd28cee59e1f",
+      "size": 2
+    }
+  }
+}

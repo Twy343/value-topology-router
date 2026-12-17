@@ -1,0 +1,251 @@
+{
+  "native": {
+    "assignments": 3102,
+    "both_seeds_changed": 6,
+    "changes": [
+      {
+        "effect": 1,
+        "qid": "2010A-P14",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2019A-P22",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "2012A-P3",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "2014A-P11",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2017A-P21",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2018B-P14",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2018B-P14",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2018B-P18",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2012B-P8",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2016B-P11",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "2016B-P11",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2011A-P13",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2013A-P20",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2013A-P20",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2019A-P8",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2011A-P16",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2014B-P11",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2012A-P20",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2012A-P20",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2012A-P17",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "2013A-P2",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2013A-P19",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2013A-P15",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2013A-P15",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2014B-P23",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "2014B-P23",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      }
+    ],
+    "correct_among_leaders": 10,
+    "costs": {
+      "all_positions": 2593.68981481,
+      "all_positions_hi": 2694.88055556,
+      "all_positions_lo": 2493.50868056,
+      "input_tokens": 511.11111111,
+      "input_tokens_hi": 537.44537037,
+      "input_tokens_lo": 486.62962963,
+      "issued_samples": 4.0,
+      "issued_samples_hi": 4.0,
+      "issued_samples_lo": 4.0,
+      "issued_tokens": 2596.61111111,
+      "issued_tokens_hi": 2697.61030093,
+      "issued_tokens_lo": 2496.6005787,
+      "output_tokens": 2085.5,
+      "output_tokens_hi": 2178.6369213,
+      "output_tokens_lo": 1992.39340278,
+      "samples": 4.0,
+      "samples_hi": 4.0,
+      "samples_lo": 4.0,
+      "tie_positions": 498.31944444,
+      "tie_positions_hi": 662.71041667,
+      "tie_positions_lo": 345.30902778,
+      "tokens": 2596.61111111,
+      "tokens_hi": 2697.61030093,
+      "tokens_lo": 2496.6005787
+    },
+    "distinct_changes": 20,
+    "excluding_resegmented": {
+      "confidence": 101,
+      "earliest": 96,
+      "full": 101
+    },
+    "full_disagreements": 0,
+    "leader_counts": {
+      "2": 17,
+      "3": 13,
+      "4": 10
+    },
+    "missing": 29,
+    "net_by_question": {
+      "0": 15,
+      "1": 5
+    },
+    "order_changes": {
+      "confidence": 0,
+      "earliest": 40,
+      "full": 0,
+      "median": 0,
+      "shortest": 0
+    },
+    "orders": 5184,
+    "questions": 108,
+    "random_laws_differ": 0,
+    "repeated_gain": 0,
+    "repeated_loss": 0,
+    "resegmented": 3,
+    "stress_sensitive": 1,
+    "tie_questions": 30,
+    "ties": 40,
+    "visits": 216
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "analysis": {
+    "admission": "reserve full future exact solve prompt lengths + 320 each and any mandatory feature inputs; width reserve 2048",
+    "admission_order_seed": 78193,
+    "bootstrap_problem_draws": 10000,
+    "bootstrap_seed": 271828,
+    "calibration_ties": "higher accuracy, lower actual mean tokens, then listed setting order",
+    "comparator_ties": [
+      "single_response",
+      "sampling_1024",
+      "sampling_2048",
+      "random_mix",
+      "text"
+    ],
+    "decision_ties": "first action in frozen phase order",
+    "discovery_min_discordant": 12,
+    "discovery_min_repeated_width_wins": 6,
+    "features": "center contextual vectors on discovery, SVD top 8 coordinates, standardize coordinates on discovery; text: standardized prompt token length and numeric literal count",
+    "half_seed_indices": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "mean_token_budget": 1024,
+    "partial": "complete four-seed blocks; enumerate every missing case; gate requires complete discovery",
+    "pca_components": 8,
+    "price_grid": [
+      0,
+      0.0025,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.25,
+      1,
+      "always_single"
+    ],
+    "primary": "sampling_2048 minus single_response; paired means within problem",
+    "random_probabilities": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "random_salt": "repeat-v1-mixture",
+    "ridge_objective": "sum squared errors + penalty * sum squared slopes; unpenalized intercept",
+    "ridge_penalty": 1.0,
+    "target_columns": [
+      "mean_delta_correctness",
+      "mean_delta_tokens_in_thousands"
+    ],
+    "topology_min_stable_unique": 4,
+    "topology_min_winner_types": 2,
+    "topology_requires_positive_transfer_minus_fixed": true
+  },
+  "answer_tokens": 320,
+  "cache": "prefix disabled; within-strategy batching only; eager execution; warm resident model",
+  "conditions": [
+    {
+      "id": "single_response",
+      "strategy": "single_response",
+      "token_budget": 4096
+    },
+    {
+      "id": "sampling_2048",
+      "strategy": "parallel_sampling",
+      "token_budget": 2048
+    },
+    {
+      "id": "sampling_4096",
+      "strategy": "parallel_sampling",
+      "token_budget": 4096
+    },
+    {
+      "id": "refinement_4096",
+      "strategy": "iterative_refinement",
+      "token_budget": 4096
+    },
+    {
+      "id": "tree_4096",
+      "strategy": "bounded_tree_search",
+      "token_budget": 4096
+    },
+    {
+      "id": "sampling_1024",
+      "strategy": "parallel_sampling",
+      "token_budget": 1024
+    }
+  ],
+  "critique_tokens": 128,
+  "dataset_id": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "dtype": "bfloat16",
+  "entrypoint": "scripts.repeat.run",
+  "final_selection": "numeric plurality; ties earliest candidate; unparseable excluded; no valid answer is failure",
+  "implementation_sha256": "f9da52a924d61d2047897e12a9cbf39a61d6c32aabf2617274872a0d8089a32f",
+  "intermediate_scoring": "same-model greedy 0..3 rating of partial path; invalid=-1; ties creation order",
+  "manifest": "configs/manifests/gsm8k-repeat-v1.json",
+  "manifest_hash": "99b001ae5f0b057fa13159729e68920275b421862cffb6b7227af01842bfd5a3",
+  "max_model_len": 2048,
+  "max_num_seqs": 4,
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "phase_conditions": {
+    "comparator": [
+      "sampling_1024"
+    ],
+    "primary": [
+      "single_response",
+      "sampling_2048"
+    ],
+    "topology": [
+      "sampling_4096",
+      "refinement_4096",
+      "tree_4096"
+    ]
+  },
+  "plan": "docs/SIX_HOUR_RESEARCH_PLAN.md",
+  "plan_sha256": "100825883d256f1f799c6995516002a19d3c0f3fa85f0bbaf6d2bc73b58fb545",
+  "refinement_rounds": 8,
+  "representation_layer": 8,
+  "representation_position": "last template token including assistant generation prefix",
+  "run_id": "repeat-v1",
+  "schedule_seeds": {
+    "comparator": 81285,
+    "primary": 81283,
+    "topology": 81284
+  },
+  "schema_version": 1,
+  "score_tokens": 4,
+  "seeds": [
+    1729,
+    2718,
+    31415,
+    16180
+  ],
+  "split": "primary",
+  "stage_gpu_seconds_max": 16200,
+  "status": "frozen",
+  "step_tokens": 96,
+  "study_sha256": "1c533372aff23ed19e05925a2798ce669d2fb43110006e548ae21d65d91c1780",
+  "temperature": 0.7,
+  "token_budget": 4096,
+  "top_p": 0.95,
+  "tree_beam_width": 2,
+  "tree_branch_width": 2,
+  "tree_depth": 2,
+  "tree_terminal_max": 8,
+  "width_max": 24
+}

@@ -1,0 +1,28 @@
+% Requires booktabs and graphicx.
+\begin{table*}[t]
+\centering\small
+\caption{Sampling policies on identical Qwen2.5-7B-Instruct streams from 300 GSM8K development questions. ESC follows Li et al. (ICLR 2024) and Adaptive-Consistency follows Aggarwal et al. (EMNLP 2023). Brackets give 95\% intervals.}
+\label{tab:esc-poster}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Policy & Correct & Accuracy (\%) & Mean tokens & In / out & Mean samples & Saved (\%) & At cap & Same as full & Gains / losses \\
+\midrule
+Two-first & 284 & 94.7 [91.5, 96.9] & 566 [532, 602] & 250 / 316 & 2.23 [2.13, 2.33] & 67.5 & 12 & 300 & 4 / 1 \\
+Two + missing-only fallback & 283 & 94.3 [91.1, 96.7] & 514 [493, 537] & 229 / 285 & 2.05 [2.01, 2.11] & 70.5 & 4 & 297 & 2 / 0 \\
+\midrule
+ESC-2 & 284 & 94.7 [91.5, 96.9] & 567 [533, 603] & 251 / 317 & 2.23 [2.13, 2.33] & 67.5 & 14 & 300 & 4 / 1 \\
+ESC-5 & 284 & 94.7 [91.5, 96.9] & 1,264 [1,227, 1,300] & 566 / 698 & 5.07 [5.01, 5.14] & 27.5 & 65 & 300 & 4 / 1 \\
+Adaptive-Consistency & 284 & 94.7 [91.5, 96.9] & 1,047 [1,010, 1,084] & 467 / 581 & 4.16 [4.09, 4.25] & 40.0 & 32 & 300 & 4 / 1 \\
+\midrule
+Single sample & 279 & 93.0 [89.5, 95.6] & 251 [243, 259] & 112 / 139 & 1.00 [1.00, 1.00] & 85.6 & 0 & 291 & 0 / 2 \\
+Fixed two & 281 & 93.7 [90.3, 96.1] & 501 [486, 516] & 224 / 277 & 2.00 [2.00, 2.00] & 71.3 & 0 & 295 & 0 / 0 \\
+One batch of up to four & 283 & 94.3 [91.1, 96.7] & 1,003 [973, 1,034] & 447 / 556 & 3.99 [3.98, 4.00] & 42.5 & 10 & 299 & 3 / 1 \\
+Four-first & 284 & 94.7 [91.5, 96.9] & 1,022 [989, 1,054] & 456 / 566 & 4.07 [4.02, 4.13] & 41.4 & 17 & 300 & 4 / 1 \\
+Cost-matched random$^{*}$ & 281.4 & 93.8 [91.0, 96.4] & 570 [553, 588] & 255 / 315 & 2.28 [2.27, 2.28] & 67.3 & 2.3 & 295.7 & 0.5 / 0.1 \\
+Full bounded sampling & 284 & 94.7 [91.5, 96.9] & 1,744 [1,735, 1,753] & 804 / 940 & 7.41 [7.20, 7.62] & 0.0 & 300 & 300 & 4 / 1 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize At cap counts requests unable to admit another prompt plus 320 reserved output tokens within 2,048 tokens. Same as full counts equal canonical answers. Gains and losses compare correctness with fixed two. In / out shows mean repeated input and actual output tokens. Saved (\%) compares total tokens with full sampling. Observed accuracy uses exact binomial intervals. Means and $^{*}$mixture expectations use a 10,000-draw question bootstrap.\end{minipage}
+\end{table*}

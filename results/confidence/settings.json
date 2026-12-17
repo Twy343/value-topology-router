@@ -1,0 +1,35 @@
+{
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 661217,
+  "epsilon": {
+    "controls": 0.0012522563012340449,
+    "replication": 0.000456150322384441
+  },
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "panels": {
+    "gsm": {
+      "cap": 5,
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "questions": 300,
+      "requests": 300
+    },
+    "native": {
+      "cap": 4,
+      "dataset_revision": "94a99b7ab8376470b041311a0fba846fbc4b8a28",
+      "questions": 108,
+      "requests": 216
+    },
+    "numina": {
+      "cap": 5,
+      "dataset_revision": "69d78a4a2c840e82d69af6bc742bda09005f6316",
+      "questions": 36,
+      "requests": 72
+    }
+  },
+  "seeds": [
+    1729,
+    2718
+  ],
+  "temperature": 1.0
+}
