@@ -1,0 +1,13 @@
+{
+  "pairs": 480,
+  "passed": true,
+  "physical_arms": 960,
+  "physical_batches": 1002,
+  "prediction_lock": "f9a049414d74aad75044e17c988d17234de1def817aced461d0b193fef1bef72",
+  "products": {
+    "questions.csv": "cd593e5de051e4db7167eb951589711bd8cb164361149e452c4b4deccf49210e",
+    "references.json": "c8c9bd8a2e1371afa203a25b3d63ad885b7239224618af5339d48b27653bdf95",
+    "summary.json": "da3a7dcad42259a2fd7175353af50eb4cef8198c441dc431473c2be7178c329b"
+  },
+  "scheduled": 480
+}

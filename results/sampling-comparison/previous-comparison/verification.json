@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "prediction_lock": "8ff64e75413a07237229916dd88bf919ff3d9270e8ff0ef6db2f59afee32abdd",
+  "products": {
+    "repeatability.csv": "be380a3865040a33f8967058e9327a94b040813a10b7bf053f9f13af6177442a",
+    "summary.json": "e80e393225d7a2ac9e922de6d08e3c5c9bacd095fe0bf75091934c9e54eed504",
+    "transfer-policies.csv": "074ef03061ab5de6ee09d5a7735f5a9cdcef412733f84ad49df1b3f3888e27b6",
+    "transfer-questions.csv": "332cd4c354cf16955db7ad29e30d3775c32036674f557ffe838fa8a92eb935bc"
+  },
+  "verified_development_requests": 800,
+  "verified_live_pairs": 300,
+  "verified_transfer_questions": 300
+}

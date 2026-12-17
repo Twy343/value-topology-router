@@ -1,0 +1,51 @@
+{
+  "allocations": {
+    "14279098": {
+      "mean_two_minus_four_seconds": -0.1472329680765766,
+      "n": 222
+    },
+    "14279712": {
+      "mean_two_minus_four_seconds": 0.05135059736619717,
+      "n": 213
+    },
+    "14279777": {
+      "mean_two_minus_four_seconds": -0.2704830236888889,
+      "n": 45
+    }
+  },
+  "complete": 480,
+  "complete_block_95": [
+    -0.2110285240834375,
+    0.08061154323281235
+  ],
+  "complete_blocks": 240,
+  "completed_by_order": {
+    "four_first": 240,
+    "pair_start": 240
+  },
+  "continuations": 23,
+  "fraction_two_first_slower": 0.10416666666666667,
+  "incomplete_qids": [],
+  "mean_two_minus_four_seconds": -0.07066620362499998,
+  "scheduled": 480,
+  "scheduled_by_order": {
+    "four_first": 240,
+    "pair_start": 240
+  },
+  "seconds_by_arm": {
+    "four_first": {
+      "p50": 3.6624550075,
+      "p90": 5.947720013800001,
+      "p95": 7.465664723249998
+    },
+    "pair_start": {
+      "p50": 3.3898912584999996,
+      "p90": 5.5389983113,
+      "p95": 7.255782810899999
+    }
+  },
+  "stratified_95": [
+    -0.2047517133394271,
+    0.06686815757026042
+  ]
+}

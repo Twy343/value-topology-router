@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "two_a",
+    "four_a"
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 61213,
+  "dataset_revision": "94a99b7ab8376470b041311a0fba846fbc4b8a28",
+  "dataset_sha256": "ef1dfe8dbccbf1c2989c37f44fcca6b3484725b938cde9282c322d4eb43c5d3f",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "order_replay": 24,
+  "per_band": 36,
+  "questions": 108,
+  "seeds": [
+    1729,
+    2718
+  ],
+  "visits": 216
+}

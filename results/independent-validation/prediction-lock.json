@@ -1,0 +1,15 @@
+{
+  "binding": "55563ed9f0297a3626b45f58f3cfd498bdd5d4314672defa0b4db5d0f2b9ebd1",
+  "earlier_transfer_overlap": 0,
+  "physical_streams": 600,
+  "predictions_sha256": "54514b65645f801ace4ec49d58eaea7c215aa49247d4849c4ea539845cbbf072",
+  "questions": 300,
+  "reference_keys_used": 0,
+  "scientific_files": {
+    "configs/report-validation-v1.json": "a2bdcb2f306f9402f0e1cb9ec3796dcd61820c6a7ecf642c71d93dc893bac31c",
+    "docs/REPORT_VALIDATION_PLAN.md": "a6e78d1eb943427b826277ddbd78eec8028a77ad7d01ca25d16f0bc27c8bd609",
+    "scripts/report_validation/common.py": "70c3fc523183dc7f3aa0efadcb8461f28a0e455526b5a6732ac35ab0c0846a79",
+    "scripts/report_validation/transfer.py": "46f20e2c7f091658702b0c98965c8c00b23d160c00a9f5455783d19ec065cb25",
+    "slurm/report_validation.sh": "0b70751cfff504d5c9c16acb135aa496ad401c0fc654665d1d598880da719548"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "gsm": {
+    "assignments": 33964,
+    "both_seeds_changed": 0,
+    "changes": [
+      {
+        "effect": 1,
+        "qid": "gsm8k/train/4668",
+        "resegmented": false,
+        "seed": 2067115024,
+        "stress": false
+      },
+      {
+        "effect": -1,
+        "qid": "gsm8k/train/331",
+        "resegmented": false,
+        "seed": 410747488,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "gsm8k/train/4299",
+        "resegmented": false,
+        "seed": 821969054,
+        "stress": false
+      }
+    ],
+    "correct_among_leaders": 4,
+    "costs": {
+      "all_positions": 1234.84666667,
+      "all_positions_hi": 1269.64708333,
+      "all_positions_lo": 1199.59966667,
+      "input_tokens": 554.72666667,
+      "input_tokens_hi": 566.15341667,
+      "input_tokens_lo": 543.47316667,
+      "issued_samples": 5.96666667,
+      "issued_samples_hi": 6.05333333,
+      "issued_samples_lo": 5.88,
+      "issued_tokens": 1451.20333333,
+      "issued_tokens_hi": 1476.4275,
+      "issued_tokens_lo": 1426.33608333,
+      "output_tokens": 685.00333333,
+      "output_tokens_hi": 715.12008333,
+      "output_tokens_lo": 655.29958333,
+      "samples": 4.96,
+      "samples_hi": 4.98,
+      "samples_lo": 4.93666667,
+      "tie_positions": 27.79,
+      "tie_positions_hi": 54.6005,
+      "tie_positions_lo": 5.68,
+      "tokens": 1239.73,
+      "tokens_hi": 1274.45508333,
+      "tokens_lo": 1204.50208333
+    },
+    "distinct_changes": 3,
+    "excluding_resegmented": {
+      "confidence": 281,
+      "earliest": 281,
+      "full": 281
+    },
+    "full_disagreements": 0,
+    "leader_counts": {
+      "2": 4,
+      "4": 1
+    },
+    "missing": 3,
+    "net_by_question": {
+      "-1": 1,
+      "0": 1,
+      "1": 1
+    },
+    "order_changes": {
+      "confidence": 0,
+      "earliest": 5,
+      "full": 0,
+      "median": 0,
+      "shortest": 0
+    },
+    "orders": 34848,
+    "questions": 300,
+    "random_laws_differ": 0,
+    "repeated_gain": 0,
+    "repeated_loss": 0,
+    "resegmented": 1,
+    "stress_sensitive": 0,
+    "tie_questions": 5,
+    "ties": 5,
+    "visits": 300
+  },
+  "numina": {
+    "assignments": 3397,
+    "both_seeds_changed": 1,
+    "changes": [
+      {
+        "effect": 0,
+        "qid": "amc/034-ac7ebb039d8e",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "amc/081-c9db23f1ec9c",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "amc/047-48f67d1625cd",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "amc/012-c26cadd43904",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "amc/012-c26cadd43904",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "amc/010-a799fd2e2bd5",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 1,
+        "qid": "amc/061-4ae2649ecef4",
+        "resegmented": false,
+        "seed": 1729,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "amc/013-f2b26707a262",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      },
+      {
+        "effect": 0,
+        "qid": "amc/015-15eadca60b24",
+        "resegmented": false,
+        "seed": 2718,
+        "stress": false
+      }
+    ],
+    "correct_among_leaders": 5,
+    "costs": {
+      "all_positions": 3236.125,
+      "all_positions_hi": 3409.490625,
+      "all_positions_lo": 3049.815625,
+      "input_tokens": 623.875,
+      "input_tokens_hi": 670.77986111,
+      "input_tokens_lo": 579.61076389,
+      "issued_samples": 4.84722222,
+      "issued_samples_hi": 5.09722222,
+      "issued_samples_lo": 4.61111111,
+      "issued_tokens": 3362.81944444,
+      "issued_tokens_hi": 3487.35,
+      "issued_tokens_lo": 3225.20625,
+      "output_tokens": 2615.45833333,
+      "output_tokens_hi": 2788.81979167,
+      "output_tokens_lo": 2432.53993056,
+      "samples": 4.55555556,
+      "samples_hi": 4.68055556,
+      "samples_lo": 4.41666667,
+      "tie_positions": 590.70833333,
+      "tie_positions_hi": 942.81909722,
+      "tie_positions_lo": 289.11041667,
+      "tokens": 3239.33333333,
+      "tokens_hi": 3412.42534722,
+      "tokens_lo": 3053.18020833
+    },
+    "distinct_changes": 8,
+    "excluding_resegmented": {
+      "confidence": 37,
+      "earliest": 34,
+      "full": 37
+    },
+    "full_disagreements": 0,
+    "leader_counts": {
+      "2": 7,
+      "3": 2,
+      "4": 2,
+      "5": 1
+    },
+    "missing": 6,
+    "net_by_question": {
+      "0": 5,
+      "1": 3
+    },
+    "order_changes": {
+      "confidence": 0,
+      "earliest": 12,
+      "full": 0,
+      "median": 0,
+      "shortest": 0
+    },
+    "orders": 5724,
+    "questions": 36,
+    "random_laws_differ": 0,
+    "repeated_gain": 0,
+    "repeated_loss": 0,
+    "resegmented": 2,
+    "stress_sensitive": 0,
+    "tie_questions": 10,
+    "ties": 12,
+    "visits": 72
+  }
+}

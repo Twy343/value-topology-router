@@ -1,0 +1,15 @@
+{
+  "binding": "7f8a5f72c7791aea3149c090a0ab31d6833b156d7c7c74592b6b78eecd345b0e",
+  "completed_arms": 600,
+  "completed_pairs": 300,
+  "files": {
+    "hardware.json": "f7a9ae4d1e030918e033c112ea6b0b52588ac40988bb5ed2b31bcc38cb1b9a5a",
+    "predictions.json.gz": "e5dc077b058b299642603dfc68a59ba1ff5135f285f5f4c186a7d057635a61f0",
+    "prefixes.json": "0a0d8ec02321f59118a9481c24e24a4f6883a6e95c222df0a360af256dbd408b",
+    "raw.json.gz": "30f9096a8d8d560c3b62a4ffcb63d0dd7d0b6c1ce15cfbda667132cb0e7fe577"
+  },
+  "io_sha256": "1896a01dfe35ab6ecd06f76ede0b36dcab4f4a436a4ebd6ee62c7c7c5d427080",
+  "reference_columns_opened": 0,
+  "run_id": "live-sampling-router-v1",
+  "scheduled": 300
+}

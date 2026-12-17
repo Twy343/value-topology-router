@@ -1,0 +1,50 @@
+{
+  "amc_seeds": [
+    1729,
+    2718
+  ],
+  "archive_settings": {
+    "margin": 2,
+    "max_num_seqs": 4,
+    "width_max": 24
+  },
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 661217,
+  "bottom_fraction": 0.1,
+  "calibration_seed_rule": "smallest recorded seed per question",
+  "cisc_budget": 5,
+  "cisc_grid": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "domains": {
+    "gsm": {
+      "answer_tokens": 320,
+      "calibration": 232,
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "evaluation": 300,
+      "requests": 300,
+      "token_budget": 2048
+    },
+    "amc": {
+      "answer_tokens": 768,
+      "calibration": 24,
+      "dataset_revision": "69d78a4a2c840e82d69af6bc742bda09005f6316",
+      "evaluation": 36,
+      "requests": 72,
+      "token_budget": 4096
+    }
+  },
+  "evidence_scale": 0.7,
+  "gate_accuracy": 0.9,
+  "group_width": 128,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "posterior": 0.95,
+  "score_batch_tokens": 6144
+}
