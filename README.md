@@ -37,6 +37,6 @@ python report_replay/recover.py
 python report_replay/recover.py --example 1183
 ```
 
-To run one analysis, use `--study` with `sampling`, `validation`, `timing`, `stopping`, `width`, `four` or `confidence`. For example, `python reproduce_results.py --study confidence` checks the two tie-breaking experiments. Run `python reproduce_results.py --figures rendered` to regenerate ten figure and table files in a new directory. Graphics can differ across fonts and library builds.
+To run one analysis, use `--study` with `sampling`, `validation`, `timing`, `stopping`, `width`, `four` or `confidence`. For example, `python reproduce_results.py --study confidence` checks the two tie-breaking experiments. Run `python reproduce_results.py --figures rendered/core` to regenerate ten figure and table files in a new directory. Graphics can differ across fonts and library builds.
 
 The tests cover voting, abstentions, budget accounting and stopping rules. The full replay checks data hashes and recomputes the seven analyses from archived measurements. The held-out and additional strategy studies provide supporting measurements and figures. [Data sources and scope](results/DATA.md) · [Replay script](reproduce_results.py) · [Data checksums](RESEARCH-SHA256SUMS)
