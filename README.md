@@ -4,6 +4,8 @@ When should a language model spend more computation on a math problem? This repo
 
 **The strongest results concern stopping and answer selection.** In the initial topology experiments, the strategy that worked best for a question rarely won again on another seed. The evidence did not justify training a prompt-only selector. [Original proposal](docs/proposal.pdf) · [Strategy experiments](results/additional/README.md)
 
+[Run the CPU demo](#demo) · [Reproduce the results](#reproduce-on-cpu) · [Troubleshooting](#troubleshooting)
+
 ## Results
 
 | Study | Main finding | Evidence |
@@ -18,23 +20,56 @@ When should a language model spend more computation on a math problem? This repo
 
 Brackets show 95% intervals. Replays reuse candidate streams across studies. The datasets and denominators should stay separate. Token savings do not guarantee shorter request times.
 
-## Reproduce on CPU
+## Demo
 
-Use Python 3.12. The replay uses the included data and requires no checkpoint, GPU, network access after installation, or earlier Git history.
+Run the stopping rules on a GSM8K question from the paper. The program reads votes and token counts from archived Qwen2.5-7B-Instruct responses. It computes each policy's stopping point, answer and token cost, then prints the answer key. It does not generate new responses or measure model latency.
+
+### Setup
+
+From the repository root, use Python 3.12. These commands are for a Bash shell. After installation, the demo runs offline on a CPU without a model download, GPU or API key.
 
 ```bash
 python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m unittest discover -s tests
-python reproduce_results.py
 ```
 
-To verify the course report as well, run the [report replay](report_replay/README.md) after installing the dependencies. The first command includes the tests and seven analyses above. The second shows where fixed two, two-first and ESC-2 stop on a recorded GSM8K example.
+### Run the opening example
+
+```bash
+python report_replay/recover.py --example 1183
+```
+
+The first two answers disagree. Fixed two takes the first answer. ESC-2 stops when the second pair agrees. Two-first keeps sampling because the leading answer has only a one-vote lead after four draws.
+
+| Policy | Votes used | Answer | Tokens |
+|---|---|---:|---:|
+| Fixed two | 13, 5 | 13 | 599 |
+| Two-first | 13, 5, 11, 11, 7, 7 | 11 | 1,854 |
+| ESC-2 | 13, 5, 11, 11 | 11 | 1,241 |
+
+The reference answer is **11**. To see where more samples hurt, replace `1183` with `689`. For a case where two solutions agree on a wrong answer, try `611`.
+
+### Troubleshooting
+
+- **Unknown question ID.** The archive covers 356 completed test questions. Use `1183`, `689` or `611` to try a known example.
+- **Missing Python package.** Activate the environment from the setup step and rerun `python -m pip install -r requirements.txt` with the same interpreter.
+- **Missing file or checksum mismatch.** Run from the repository root with the full checkout. If a data file changed, use a clean copy of the same revision. Keep local edits separate.
+- **Assertions disabled.** Omit `-O` and unset `PYTHONOPTIMIZE` so the replay can check its calculations.
+
+## Reproduce on CPU
+
+After setup, run the [full report replay](report_replay/README.md) to execute the tests, reproduce the seven studies, check the report estimates and numerical tables, and regenerate the three report figures in `rendered/report-replay/`.
 
 ```bash
 python report_replay/recover.py
-python report_replay/recover.py --example 1183
+```
+
+To run the tests or the seven core analyses separately, use
+
+```bash
+python -m unittest discover -s tests
+python reproduce_results.py
 ```
 
 To run one analysis, use `--study` with `sampling`, `validation`, `timing`, `stopping`, `width`, `four` or `confidence`. For example, `python reproduce_results.py --study confidence` checks the two tie-breaking experiments. Run `python reproduce_results.py --figures rendered/core` to regenerate ten figure and table files in a new directory. Graphics can differ across fonts and library builds.
